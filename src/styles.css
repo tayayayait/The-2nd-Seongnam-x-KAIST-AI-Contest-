@@ -1,0 +1,646 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+/*
+ * 다크 모드 변형 (§2.2)
+ * 토큰 재정의가 기본 수단이지만, `dark:` 유틸리티가 필요한 경우를 위해 변형도 등록한다.
+ * 명시 선택(data-theme="dark")과 시스템 설정 둘 다 인식한다.
+ */
+@custom-variant dark {
+  &:where([data-theme="dark"], [data-theme="dark"] *) {
+    @slot;
+  }
+  @media (prefers-color-scheme: dark) {
+    &:where(:root:not([data-theme="light"]) *, :root:not([data-theme="light"])) {
+      @slot;
+    }
+  }
+}
+
+/* Pretendard Variable — SIL OFL 1.1, 셀프호스팅 (§2.5) */
+@font-face {
+  font-family: "Pretendard Variable";
+  font-weight: 45 920;
+  font-style: normal;
+  font-display: swap;
+  src:
+    local("Pretendard Variable"),
+    url("/fonts/PretendardVariable.woff2") format("woff2-variations");
+}
+
+/*
+ * 성남 세이프워크 디자인 토큰 — 상세서 §2 기준.
+ * 문서에 명시된 값을 그대로 구현한다. 컴포넌트에서 raw hex 사용 금지.
+ */
+
+@theme inline {
+  --color-background: var(--color-bg);
+  --color-foreground: var(--color-fg);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--card);
+  --color-popover-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--on-primary);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--on-secondary);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--on-accent);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-input: var(--border);
+  --color-ring: var(--ring);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--on-destructive);
+  --color-success: var(--success);
+  --color-success-foreground: var(--on-success);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--on-warning);
+  --color-info: var(--info);
+  --color-info-foreground: var(--on-info);
+
+  --color-risk-1: var(--risk-1);
+  --color-risk-2: var(--risk-2);
+  --color-risk-3: var(--risk-3);
+  --color-risk-4: var(--risk-4);
+  --color-risk-5: var(--risk-5);
+  --color-risk-unknown: var(--risk-unknown);
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --radius-full: 9999px;
+
+  --font-sans: var(--font-app);
+
+  --shadow-sm: var(--shadow-1);
+  --shadow-md: var(--shadow-2);
+  --shadow-lg: var(--shadow-3);
+  --shadow-map: var(--shadow-m);
+
+  --ease-out-app: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-app: cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-inout-app: cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+:root {
+  /* Brand & Surface (§2.1) */
+  --primary: #0f172a;
+  --on-primary: #ffffff;
+  --secondary: #334155;
+  --on-secondary: #ffffff;
+  --accent: #0369a1;
+  --on-accent: #ffffff;
+
+  --color-bg: #f8fafc;
+  --color-fg: #020617;
+  --card: #ffffff;
+  --card-foreground: #020617;
+  --muted: #e8ecf1;
+  --muted-foreground: #475569;
+  --border: #e2e8f0;
+  --ring: #0f172a;
+
+  --destructive: #dc2626;
+  --on-destructive: #ffffff;
+  --success: #15803d;
+  --on-success: #ffffff;
+  --warning: #b45309;
+  --on-warning: #ffffff;
+  --info: #0369a1;
+  --on-info: #ffffff;
+
+  --scrim: rgb(2 6 23 / 0.55);
+  --map-dim: rgb(2 6 23 / 0.2);
+
+  /* 앱 헤더 배경 (§5.0) — 반투명 + blur. 다크 모드에서 별도 재정의한다. */
+  --header-bg: rgb(255 255 255 / 0.92);
+
+  /* 위험도 스케일 (§2.3) — 다크 모드에서도 동일 유지 */
+  --risk-1: #ffffb2;
+  --risk-1-fill: rgb(255 255 178 / 0.55);
+  --risk-1-stroke: #e5c76b;
+  --risk-2: #fecc5c;
+  --risk-2-fill: rgb(254 204 92 / 0.6);
+  --risk-2-stroke: #d9a032;
+  --risk-3: #fd8d3c;
+  --risk-3-fill: rgb(253 141 60 / 0.65);
+  --risk-3-stroke: #d9691f;
+  --risk-4: #f03b20;
+  --risk-4-fill: rgb(240 59 32 / 0.7);
+  --risk-4-stroke: #c42a12;
+  --risk-5: #bd0026;
+  --risk-5-fill: rgb(189 0 38 / 0.75);
+  --risk-5-stroke: #8a001c;
+  --risk-unknown: #cbd5e1;
+  --risk-unknown-fill: rgb(203 213 225 / 0.45);
+
+  /*
+   * 지도 표면 색 — 위험도 스케일과 같은 이유로 다크 모드에서도 바꾸지 않는다.
+   * 지도 위 데이터의 대비 기준선이므로 테마에 따라 변하면 등급 판독이 흔들린다.
+   */
+  --map-canvas: #eef2f6;
+  --map-marker-halo: #ffffff;
+  /*
+   * Phase 2 — 성남시 밖을 덮는 마스크.
+   * --map-dim(야간 딤)과 별개다. 야간 딤은 지도 전체를 덮고,
+   * 이건 경계 바깥만 덮는다. 두 개가 겹치면 바깥이 더 어두워지는데 의도된 결과다.
+   */
+  --map-mask: rgb(15 23 42 / 0.45);
+  --map-boundary: #1d4ed8;
+
+  /*
+   * 경로 폴리라인 (§5.2 표). 비선택 경로 색은 상세서가 값을 직접 명시했다.
+   * 지도 표면 위에 그려지므로 --map-canvas와 같은 이유로 다크 모드에서도 바꾸지 않는다.
+   * (선택 경로는 --accent, 위험 구간은 --risk-5를 그대로 쓴다)
+   */
+  --route-inactive: #94a3b8;
+
+  /* Badge 종류별 색 (§4.4) — 모두 배경 대비 4.5:1 이상 */
+  --badge-info-bg: #e0f2fe;
+  --badge-info-fg: #075985;
+  --badge-success-bg: #dcfce7;
+  --badge-success-fg: #166534;
+  --badge-warning-bg: #fef3c7;
+  --badge-warning-fg: #92400e;
+  --badge-danger-bg: #fee2e2;
+  --badge-danger-fg: #991b1b;
+
+  /* 위험요인 카테고리 (§2.4) */
+  --cat-accident: #b91c1c;
+  --cat-sidewalk: #c2410c;
+  --cat-sidewalk_blocked: #a16207;
+  --cat-slope: #4d7c0f;
+  --cat-lighting: #1d4ed8;
+  --cat-visibility: #6d28d9;
+  --cat-crosswalk: #0e7490;
+  --cat-school_zone: #be185d;
+
+  /* Typography (§2.5) */
+  --font-app:
+    "Pretendard Variable", "Pretendard", "Noto Sans KR", -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+
+  /* Shadow (§2.7) */
+  --shadow-1: 0 1px 2px 0 rgb(2 6 23 / 0.06);
+  --shadow-2: 0 2px 8px -1px rgb(2 6 23 / 0.1), 0 1px 3px -1px rgb(2 6 23 / 0.06);
+  --shadow-3: 0 8px 24px -4px rgb(2 6 23 / 0.14), 0 2px 6px -2px rgb(2 6 23 / 0.08);
+  --shadow-m: 0 2px 12px 0 rgb(2 6 23 / 0.18);
+
+  /* 간격 스케일 — 4px 리듬, Density 6 (§2.6) */
+  --space-0: 0px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* 보더 (§2.7) */
+  --border-width: 1px;
+  --border-width-strong: 2px;
+
+  /*
+   * SidePanel 폭 (§3.2) — 데스크톱 지도 상세 패널.
+   *
+   * 단일 정의로 두는 이유: 패널 자신의 폭과, 패널에 가리지 않아야 하는
+   * 지도 위 컨트롤(범례 등)의 좌측 오프셋이 **같은 값**이어야 한다.
+   * 두 군데에 숫자를 적으면 폭을 바꿀 때 범례가 패널 뒤로 숨는다.
+   * 모바일은 BottomSheet를 쓰므로 0이다.
+   */
+  --side-panel-w: 0px;
+
+  /* z-index (§2.8) — 카카오/네이버 SDK가 0~100대를 쓰므로 앱 UI는 200부터 */
+  --z-map: 0;
+  --z-map-overlay: 100;
+  --z-map-control: 200;
+  --z-sticky: 300;
+  --z-fab: 400;
+  --z-sheet: 500;
+  --z-scrim: 600;
+  --z-modal: 700;
+  --z-toast: 800;
+  --z-tooltip: 900;
+
+  /* Motion (§2.9) */
+  --dur-instant: 100ms;
+  --dur-fast: 150ms;
+  --dur-base: 200ms;
+  --dur-slow: 280ms;
+  --dur-slower: 350ms;
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-inout: cubic-bezier(0.65, 0, 0.35, 1);
+
+  /* 헤더 높이 (§3.4) — 스크롤 앵커 보정에 사용 */
+  --header-h: 56px;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --header-h: 64px;
+    /* §3.2 SidePanel 폭. md 320 / lg 400 / xl 440 */
+    --side-panel-w: 320px;
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --side-panel-w: 400px;
+  }
+}
+
+@media (min-width: 1280px) {
+  :root {
+    --side-panel-w: 440px;
+  }
+}
+
+/*
+ * 다크 모드 (§2.2)
+ * 규칙: 라이트 값을 반전시키지 않는다. 아래 토큰만 재정의한다.
+ *       위험도 스케일(§2.3)은 지도 위 데이터 색상이므로 절대 건드리지 않는다.
+ * 주의: 상세서 §2.2 원문은 셀렉터와 @media를 한 규칙에 섞어 놓아 파싱되지 않는다.
+ *       값은 그대로 두고 두 블록으로 분리해 구현한다.
+ */
+:root[data-theme="dark"] {
+  --color-bg: #020617;
+  --color-fg: #f1f5f9;
+  --card: #0f172a;
+  --card-foreground: #f1f5f9;
+  --muted: #1e293b;
+  --muted-foreground: #94a3b8;
+  --border: #334155;
+  --accent: #38bdf8;
+  --on-accent: #041b2d;
+  --destructive: #f87171;
+  --on-destructive: #450a0a;
+  --ring: #38bdf8;
+  --scrim: rgb(0 0 0 / 0.7);
+  --header-bg: rgb(15 23 42 / 0.92);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --color-bg: #020617;
+    --color-fg: #f1f5f9;
+    --card: #0f172a;
+    --card-foreground: #f1f5f9;
+    --muted: #1e293b;
+    --muted-foreground: #94a3b8;
+    --border: #334155;
+    --accent: #38bdf8;
+    --on-accent: #041b2d;
+    --destructive: #f87171;
+    --on-destructive: #450a0a;
+    --ring: #38bdf8;
+    --scrim: rgb(0 0 0 / 0.7);
+    --header-bg: rgb(15 23 42 / 0.92);
+  }
+}
+
+/* 관리자 화면 — Density 8 (§2.6). --space-4→3, --space-6→4로 축소 */
+:root[data-density="compact"] {
+  --space-4: 12px;
+  --space-6: 16px;
+}
+
+:root[data-textsize="large"] {
+  font-size: 20px;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  html {
+    font-size: 16px;
+    /* WCAG 2.2 2.4.11 — 스티키 헤더가 키보드 포커스를 가리지 않게 (§3.4) */
+    scroll-padding-top: calc(var(--header-h) + 8px);
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-app);
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    text-wrap: balance;
+  }
+}
+
+@utility num {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+}
+
+/* 타입 스케일 (§2.5) */
+@utility text-display {
+  font-size: 2.5rem;
+  line-height: 1.1;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+}
+@utility text-h1 {
+  font-size: 1.75rem;
+  line-height: 1.36;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+@utility text-h2 {
+  font-size: 1.5rem;
+  line-height: 1.42;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+@utility text-h3 {
+  font-size: 1.25rem;
+  line-height: 1.5;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+@utility text-h4 {
+  font-size: 1.125rem;
+  line-height: 1.56;
+  font-weight: 600;
+}
+@utility text-body-lg {
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+@utility text-body {
+  font-size: 1rem;
+  line-height: 1.63;
+}
+@utility text-body-sm {
+  font-size: 0.875rem;
+  line-height: 1.57;
+}
+@utility text-caption {
+  font-size: 0.8125rem;
+  line-height: 1.54;
+}
+@utility text-label {
+  font-size: 0.875rem;
+  line-height: 1.43;
+  font-weight: 600;
+}
+@utility text-overline {
+  font-size: 0.75rem;
+  line-height: 1.33;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+@utility text-num-lg {
+  font-size: 2rem;
+  line-height: 1.13;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+}
+@utility text-num {
+  font-size: 1rem;
+  line-height: 1.5;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+@utility focus-ring {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+/*
+ * Button 상태 (§4.1)
+ * hover 배경 밝기 −8%, active −16%. color-mix로 계산하므로
+ * 다크 모드에서 --accent가 바뀌어도 자동으로 따라간다.
+ *
+ * 주의: §4.1 표는 primary hover를 `#02598A`(약 −14%)로 예시했는데
+ *       같은 표의 규칙(−8%)과 어긋난다. 규칙 쪽을 채택했다.
+ *       하드코딩 hex를 쓰면 다크 모드에서 잘못된 색이 된다.
+ * active에 transform을 주지 않는다 — 레이아웃이 흔들린다.
+ */
+@layer components {
+  .sw-btn[data-variant="primary"]:not(:disabled):hover {
+    background-color: color-mix(in srgb, var(--accent) 92%, #000);
+  }
+  .sw-btn[data-variant="primary"]:not(:disabled):active {
+    background-color: color-mix(in srgb, var(--accent) 84%, #000);
+  }
+
+  .sw-btn[data-variant="destructive"]:not(:disabled):hover {
+    background-color: color-mix(in srgb, var(--destructive) 92%, #000);
+  }
+  .sw-btn[data-variant="destructive"]:not(:disabled):active {
+    background-color: color-mix(in srgb, var(--destructive) 84%, #000);
+  }
+
+  .sw-btn[data-variant="secondary"]:not(:disabled):hover {
+    background-color: color-mix(in srgb, var(--card) 92%, var(--accent));
+  }
+  .sw-btn[data-variant="secondary"]:not(:disabled):active {
+    background-color: color-mix(in srgb, var(--card) 84%, var(--accent));
+  }
+
+  .sw-btn[data-variant="ghost"]:not(:disabled):hover,
+  .sw-btn[data-variant="icon"]:not(:disabled):hover {
+    background-color: var(--muted);
+  }
+  .sw-btn[data-variant="ghost"]:not(:disabled):active,
+  .sw-btn[data-variant="icon"]:not(:disabled):active {
+    background-color: color-mix(in srgb, var(--muted) 84%, #000);
+  }
+
+  /* Input 상태 (§4.2 표) */
+  .sw-field::placeholder {
+    color: var(--muted-foreground);
+  }
+  .sw-field:not(:disabled):not([aria-invalid="true"]):hover {
+    border-color: color-mix(in srgb, var(--border) 55%, var(--color-fg));
+  }
+  .sw-field:not(:disabled):not([aria-invalid="true"]):focus {
+    border: 2px solid var(--accent);
+    outline: 2px solid var(--ring);
+    outline-offset: 1px;
+  }
+  .sw-field:read-only:not(:disabled) {
+    background-color: var(--muted);
+    cursor: default;
+  }
+
+  /*
+   * Toast 위치 (§4.7)
+   * 모바일: 하단 탭바(56px) 위로 띄운다 → bottom: calc(88px + safe-area)
+   * 데스크톱: 우상단 top 80px / right 24px
+   */
+  [data-sonner-toaster] {
+    z-index: var(--z-toast);
+    bottom: calc(88px + env(safe-area-inset-bottom, 0px)) !important;
+    width: calc(100vw - 2rem) !important;
+  }
+  @media (min-width: 768px) {
+    [data-sonner-toaster] {
+      top: 80px !important;
+      right: 24px !important;
+      bottom: auto !important;
+      left: auto !important;
+      width: 360px !important;
+      transform: none !important;
+    }
+  }
+  .sw-toast {
+    padding: 12px 16px;
+  }
+
+  /* Chip hover (§4.4 표) — 선택되지 않은 상태에만 적용 */
+  .sw-chip:not(:disabled):not([aria-pressed="true"]):not([aria-checked="true"]):hover {
+    background-color: color-mix(in srgb, var(--card) 92%, var(--color-fg));
+    border-color: color-mix(in srgb, var(--border) 60%, var(--color-fg));
+  }
+}
+
+/* 다크 모드 Badge — 어두운 배경 위에서 대비를 확보하도록 값을 뒤집는다 (§2.2) */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --badge-info-bg: #082f49;
+    --badge-info-fg: #bae6fd;
+    --badge-success-bg: #052e16;
+    --badge-success-fg: #bbf7d0;
+    --badge-warning-bg: #431407;
+    --badge-warning-fg: #fed7aa;
+    --badge-danger-bg: #450a0a;
+    --badge-danger-fg: #fecaca;
+  }
+}
+
+:root[data-theme="dark"] {
+  --badge-info-bg: #082f49;
+  --badge-info-fg: #bae6fd;
+  --badge-success-bg: #052e16;
+  --badge-success-fg: #bbf7d0;
+  --badge-warning-bg: #431407;
+  --badge-warning-fg: #fed7aa;
+  --badge-danger-bg: #450a0a;
+  --badge-danger-fg: #fecaca;
+}
+
+@keyframes sw-rotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@utility sw-spin {
+  animation: sw-rotate 900ms linear infinite;
+}
+
+/* 안전 영역 (§3.3) */
+@utility safe-top {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+@utility safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+@utility safe-x {
+  padding-left: env(safe-area-inset-left, 0px);
+  padding-right: env(safe-area-inset-right, 0px);
+}
+/* 하단 고정 CTA가 있는 스크롤 컨테이너 — 콘텐츠가 가려지지 않게 (§3.3) */
+@utility pb-cta {
+  padding-bottom: calc(72px + env(safe-area-inset-bottom, 0px));
+}
+
+/* 콘텐츠 폭 (§3.5) */
+@utility prose-narrow {
+  max-width: 65ch;
+}
+/* 표는 반드시 이 래퍼 안에 둔다. body 가로 스크롤 금지 (§3.5) */
+@utility table-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* 칩 가로 스크롤 컨테이너 — 스크롤바 숨김 + 좌우 페이드 마스크 (§4.4) */
+@utility chip-scroller {
+  overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  mask-image: linear-gradient(
+    to right,
+    transparent 0,
+    #000 12px,
+    #000 calc(100% - 12px),
+    transparent 100%
+  );
+}
+@utility chip-scroller-hide-bar {
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@layer base {
+  :where(a, button, input, select, textarea, [tabindex]):focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+}
+
+@keyframes sw-shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+@utility skeleton {
+  background: linear-gradient(90deg, var(--muted) 25%, #f1f5f9 50%, var(--muted) 75%);
+  background-size: 200% 100%;
+  animation: sw-shimmer 1400ms linear infinite;
+  border-radius: var(--radius-sm);
+}
+
+@keyframes sw-sheet-in {
+  from {
+    transform: translateY(16px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@utility sheet-in {
+  animation: sw-sheet-in var(--dur-slow) cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

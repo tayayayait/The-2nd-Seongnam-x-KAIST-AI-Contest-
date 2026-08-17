@@ -1,0 +1,3706 @@
+{
+  "fetchedAt": "2026-08-17T05:00:38.432Z",
+  "source": "NASA/USGS SRTM 30m (SRTMGL1) via OpenTopoData",
+  "endpoint": "https://api.opentopodata.org/v1/srtm30m",
+  "note": "격자당 3×3 표본, 인접 표본(약 200m) 간 최대 경사",
+  "stats": {
+    "측정된_격자": "410 / 410",
+    "실패_표본": 0,
+    "평균경사_중앙값_pct": 8.3,
+    "평균경사_90분위_pct": 16.4,
+    "평균경사_최대_pct": 26.8,
+    "최대경사_중앙값_pct": 19.8
+  },
+  "cells": [
+    {
+      "cell_id": "SN-0004",
+      "samples": 9,
+      "elevations": [248, 186, 166, 261, 216, 155, 292, 241, 165],
+      "mean_slope_pct": 17.5,
+      "max_slope_pct": 34.2,
+      "relief_m": 137,
+      "mean_elev_m": 214
+    },
+    {
+      "cell_id": "SN-0005",
+      "samples": 9,
+      "elevations": [256, 232, 168, 198, 189, 165, 161, 194, 139],
+      "mean_slope_pct": 16,
+      "max_slope_pct": 32.8,
+      "relief_m": 117,
+      "mean_elev_m": 189
+    },
+    {
+      "cell_id": "SN-0006",
+      "samples": 9,
+      "elevations": [158, 178, 130, 148, 139, 124, 165, 126, 100],
+      "mean_slope_pct": 11,
+      "max_slope_pct": 22.1,
+      "relief_m": 78,
+      "mean_elev_m": 141
+    },
+    {
+      "cell_id": "SN-0007",
+      "samples": 9,
+      "elevations": [139, 130, 91, 136, 103, 83, 80, 74, 94],
+      "mean_slope_pct": 11.1,
+      "max_slope_pct": 31.7,
+      "relief_m": 65,
+      "mean_elev_m": 103
+    },
+    {
+      "cell_id": "SN-0008",
+      "samples": 9,
+      "elevations": [66, 54, 81, 43, 49, 54, 43, 41, 53],
+      "mean_slope_pct": 5.4,
+      "max_slope_pct": 15.3,
+      "relief_m": 40,
+      "mean_elev_m": 54
+    },
+    {
+      "cell_id": "SN-0009",
+      "samples": 9,
+      "elevations": [48, 58, 51, 40, 46, 56, 36, 31, 43],
+      "mean_slope_pct": 4.6,
+      "max_slope_pct": 8.5,
+      "relief_m": 27,
+      "mean_elev_m": 45
+    },
+    {
+      "cell_id": "SN-0010",
+      "samples": 9,
+      "elevations": [41, 43, 38, 44, 52, 33, 50, 52, 43],
+      "mean_slope_pct": 3.2,
+      "max_slope_pct": 8.6,
+      "relief_m": 19,
+      "mean_elev_m": 44
+    },
+    {
+      "cell_id": "SN-0011",
+      "samples": 9,
+      "elevations": [83, 45, 47, 49, 55, 53, 63, 47, 41],
+      "mean_slope_pct": 6.6,
+      "max_slope_pct": 19.3,
+      "relief_m": 42,
+      "mean_elev_m": 54
+    },
+    {
+      "cell_id": "SN-0012",
+      "samples": 9,
+      "elevations": [48, 45, 49, 42, 69, 63, 44, 81, 65],
+      "mean_slope_pct": 6.3,
+      "max_slope_pct": 16.7,
+      "relief_m": 39,
+      "mean_elev_m": 56
+    },
+    {
+      "cell_id": "SN-0013",
+      "samples": 9,
+      "elevations": [50, 80, 61, 56, 57, 61, 42, 65, 64],
+      "mean_slope_pct": 5.5,
+      "max_slope_pct": 13.5,
+      "relief_m": 38,
+      "mean_elev_m": 60
+    },
+    {
+      "cell_id": "SN-0014",
+      "samples": 9,
+      "elevations": [54, 55, 61, 56, 64, 70, 56, 62, 70],
+      "mean_slope_pct": 2.4,
+      "max_slope_pct": 5.1,
+      "relief_m": 16,
+      "mean_elev_m": 61
+    },
+    {
+      "cell_id": "SN-0015",
+      "samples": 9,
+      "elevations": [58, 58, 61, 60, 63, 65, 60, 68, 73],
+      "mean_slope_pct": 1.9,
+      "max_slope_pct": 4.5,
+      "relief_m": 15,
+      "mean_elev_m": 63
+    },
+    {
+      "cell_id": "SN-0016",
+      "samples": 9,
+      "elevations": [61, 73, 77, 75, 87, 91, 74, 96, 119],
+      "mean_slope_pct": 6.7,
+      "max_slope_pct": 15.9,
+      "relief_m": 58,
+      "mean_elev_m": 84
+    },
+    {
+      "cell_id": "SN-0017",
+      "samples": 9,
+      "elevations": [74, 88, 112, 76, 86, 91, 73, 77, 94],
+      "mean_slope_pct": 4.7,
+      "max_slope_pct": 11.9,
+      "relief_m": 39,
+      "mean_elev_m": 86
+    },
+    {
+      "cell_id": "SN-0018",
+      "samples": 9,
+      "elevations": [74, 73, 87, 118, 94, 76, 150, 131, 105],
+      "mean_slope_pct": 12,
+      "max_slope_pct": 24.9,
+      "relief_m": 77,
+      "mean_elev_m": 101
+    },
+    {
+      "cell_id": "SN-0019",
+      "samples": 9,
+      "elevations": [159, 140, 119, 180, 176, 145, 188, 201, 183],
+      "mean_slope_pct": 11.2,
+      "max_slope_pct": 21.5,
+      "relief_m": 82,
+      "mean_elev_m": 166
+    },
+    {
+      "cell_id": "SN-0100",
+      "samples": 9,
+      "elevations": [305, 312, 234, 305, 264, 247, 289, 209, 220],
+      "mean_slope_pct": 16.3,
+      "max_slope_pct": 36.1,
+      "relief_m": 103,
+      "mean_elev_m": 265
+    },
+    {
+      "cell_id": "SN-0101",
+      "samples": 9,
+      "elevations": [285, 201, 204, 275, 203, 168, 237, 180, 133],
+      "mean_slope_pct": 18,
+      "max_slope_pct": 37.9,
+      "relief_m": 152,
+      "mean_elev_m": 210
+    },
+    {
+      "cell_id": "SN-0102",
+      "samples": 9,
+      "elevations": [214, 168, 123, 182, 143, 107, 141, 108, 99],
+      "mean_slope_pct": 15.2,
+      "max_slope_pct": 23.2,
+      "relief_m": 115,
+      "mean_elev_m": 143
+    },
+    {
+      "cell_id": "SN-0103",
+      "samples": 9,
+      "elevations": [123, 120, 126, 173, 162, 154, 158, 139, 133],
+      "mean_slope_pct": 10.4,
+      "max_slope_pct": 28.3,
+      "relief_m": 53,
+      "mean_elev_m": 143
+    },
+    {
+      "cell_id": "SN-0104",
+      "samples": 9,
+      "elevations": [150, 123, 115, 136, 138, 105, 138, 137, 115],
+      "mean_slope_pct": 5.9,
+      "max_slope_pct": 14.9,
+      "relief_m": 45,
+      "mean_elev_m": 129
+    },
+    {
+      "cell_id": "SN-0105",
+      "samples": 9,
+      "elevations": [146, 118, 94, 145, 107, 91, 141, 92, 102],
+      "mean_slope_pct": 8.3,
+      "max_slope_pct": 22.1,
+      "relief_m": 55,
+      "mean_elev_m": 115
+    },
+    {
+      "cell_id": "SN-0106",
+      "samples": 9,
+      "elevations": [120, 87, 104, 113, 81, 115, 105, 82, 133],
+      "mean_slope_pct": 9.5,
+      "max_slope_pct": 23,
+      "relief_m": 52,
+      "mean_elev_m": 104
+    },
+    {
+      "cell_id": "SN-0107",
+      "samples": 9,
+      "elevations": [103, 82, 136, 91, 83, 129, 88, 84, 89],
+      "mean_slope_pct": 8.2,
+      "max_slope_pct": 24.3,
+      "relief_m": 54,
+      "mean_elev_m": 98
+    },
+    {
+      "cell_id": "SN-0108",
+      "samples": 9,
+      "elevations": [84, 71, 77, 51, 57, 66, 54, 77, 103],
+      "mean_slope_pct": 8.7,
+      "max_slope_pct": 21,
+      "relief_m": 52,
+      "mean_elev_m": 71
+    },
+    {
+      "cell_id": "SN-0109",
+      "samples": 9,
+      "elevations": [60, 95, 113, 68, 86, 89, 50, 77, 51],
+      "mean_slope_pct": 9.8,
+      "max_slope_pct": 21.5,
+      "relief_m": 63,
+      "mean_elev_m": 77
+    },
+    {
+      "cell_id": "SN-0110",
+      "samples": 9,
+      "elevations": [38, 59, 42, 30, 35, 38, 46, 35, 39],
+      "mean_slope_pct": 4.8,
+      "max_slope_pct": 13.6,
+      "relief_m": 29,
+      "mean_elev_m": 40
+    },
+    {
+      "cell_id": "SN-0111",
+      "samples": 9,
+      "elevations": [59, 34, 35, 41, 42, 43, 39, 45, 47],
+      "mean_slope_pct": 3.4,
+      "max_slope_pct": 11.3,
+      "relief_m": 25,
+      "mean_elev_m": 43
+    },
+    {
+      "cell_id": "SN-0112",
+      "samples": 9,
+      "elevations": [40, 44, 50, 58, 49, 57, 55, 57, 49],
+      "mean_slope_pct": 3.7,
+      "max_slope_pct": 10.2,
+      "relief_m": 18,
+      "mean_elev_m": 51
+    },
+    {
+      "cell_id": "SN-0113",
+      "samples": 9,
+      "elevations": [59, 50, 50, 58, 60, 54, 57, 64, 48],
+      "mean_slope_pct": 2.7,
+      "max_slope_pct": 7.2,
+      "relief_m": 16,
+      "mean_elev_m": 56
+    },
+    {
+      "cell_id": "SN-0114",
+      "samples": 9,
+      "elevations": [63, 56, 50, 65, 56, 47, 54, 45, 48],
+      "mean_slope_pct": 2.9,
+      "max_slope_pct": 6.2,
+      "relief_m": 20,
+      "mean_elev_m": 54
+    },
+    {
+      "cell_id": "SN-0115",
+      "samples": 9,
+      "elevations": [60, 45, 59, 54, 48, 61, 55, 55, 63],
+      "mean_slope_pct": 3.1,
+      "max_slope_pct": 6.8,
+      "relief_m": 18,
+      "mean_elev_m": 56
+    },
+    {
+      "cell_id": "SN-0116",
+      "samples": 9,
+      "elevations": [61, 52, 64, 91, 68, 70, 109, 80, 104],
+      "mean_slope_pct": 9.2,
+      "max_slope_pct": 19.3,
+      "relief_m": 57,
+      "mean_elev_m": 78
+    },
+    {
+      "cell_id": "SN-0117",
+      "samples": 9,
+      "elevations": [116, 93, 110, 106, 110, 108, 98, 86, 91],
+      "mean_slope_pct": 6,
+      "max_slope_pct": 13.6,
+      "relief_m": 30,
+      "mean_elev_m": 102
+    },
+    {
+      "cell_id": "SN-0118",
+      "samples": 9,
+      "elevations": [81, 81, 89, 82, 91, 85, 110, 119, 96],
+      "mean_slope_pct": 5.9,
+      "max_slope_pct": 15.9,
+      "relief_m": 38,
+      "mean_elev_m": 93
+    },
+    {
+      "cell_id": "SN-0119",
+      "samples": 9,
+      "elevations": [118, 117, 108, 146, 132, 99, 179, 157, 112],
+      "mean_slope_pct": 10.5,
+      "max_slope_pct": 20.3,
+      "relief_m": 80,
+      "mean_elev_m": 130
+    },
+    {
+      "cell_id": "SN-0120",
+      "samples": 9,
+      "elevations": [207, 152, 123, 232, 162, 119, 239, 174, 137],
+      "mean_slope_pct": 14.8,
+      "max_slope_pct": 31.5,
+      "relief_m": 120,
+      "mean_elev_m": 172
+    },
+    {
+      "cell_id": "SN-0121",
+      "samples": 9,
+      "elevations": [251, 179, 149, 266, 201, 178, 273, 259, 208],
+      "mean_slope_pct": 17.2,
+      "max_slope_pct": 32.8,
+      "relief_m": 124,
+      "mean_elev_m": 218
+    },
+    {
+      "cell_id": "SN-0200",
+      "samples": 9,
+      "elevations": [205, 148, 124, 201, 146, 133, 217, 188, 125],
+      "mean_slope_pct": 12.9,
+      "max_slope_pct": 28.4,
+      "relief_m": 93,
+      "mean_elev_m": 165
+    },
+    {
+      "cell_id": "SN-0201",
+      "samples": 9,
+      "elevations": [201, 160, 123, 173, 146, 96, 148, 133, 85],
+      "mean_slope_pct": 13.8,
+      "max_slope_pct": 22.5,
+      "relief_m": 116,
+      "mean_elev_m": 141
+    },
+    {
+      "cell_id": "SN-0202",
+      "samples": 9,
+      "elevations": [132, 116, 83, 118, 95, 81, 93, 83, 75],
+      "mean_slope_pct": 7.7,
+      "max_slope_pct": 14.9,
+      "relief_m": 57,
+      "mean_elev_m": 97
+    },
+    {
+      "cell_id": "SN-0203",
+      "samples": 9,
+      "elevations": [113, 83, 77, 142, 119, 75, 118, 98, 69],
+      "mean_slope_pct": 11.3,
+      "max_slope_pct": 20.4,
+      "relief_m": 73,
+      "mean_elev_m": 99
+    },
+    {
+      "cell_id": "SN-0204",
+      "samples": 9,
+      "elevations": [105, 93, 70, 91, 74, 66, 99, 73, 65],
+      "mean_slope_pct": 5.7,
+      "max_slope_pct": 11.7,
+      "relief_m": 40,
+      "mean_elev_m": 82
+    },
+    {
+      "cell_id": "SN-0205",
+      "samples": 9,
+      "elevations": [90, 65, 63, 79, 62, 61, 92, 60, 66],
+      "mean_slope_pct": 4.8,
+      "max_slope_pct": 14.4,
+      "relief_m": 32,
+      "mean_elev_m": 71
+    },
+    {
+      "cell_id": "SN-0206",
+      "samples": 9,
+      "elevations": [91, 60, 65, 82, 53, 59, 109, 53, 62],
+      "mean_slope_pct": 7.6,
+      "max_slope_pct": 25.2,
+      "relief_m": 56,
+      "mean_elev_m": 70
+    },
+    {
+      "cell_id": "SN-0207",
+      "samples": 9,
+      "elevations": [117, 52, 67, 97, 54, 58, 74, 55, 51],
+      "mean_slope_pct": 8.6,
+      "max_slope_pct": 29.3,
+      "relief_m": 66,
+      "mean_elev_m": 69
+    },
+    {
+      "cell_id": "SN-0208",
+      "samples": 9,
+      "elevations": [72, 50, 49, 60, 53, 46, 89, 96, 92],
+      "mean_slope_pct": 8.2,
+      "max_slope_pct": 26,
+      "relief_m": 50,
+      "mean_elev_m": 67
+    },
+    {
+      "cell_id": "SN-0209",
+      "samples": 9,
+      "elevations": [90, 105, 106, 58, 68, 85, 41, 39, 71],
+      "mean_slope_pct": 10,
+      "max_slope_pct": 21,
+      "relief_m": 67,
+      "mean_elev_m": 74
+    },
+    {
+      "cell_id": "SN-0210",
+      "samples": 9,
+      "elevations": [42, 36, 61, 35, 40, 38, 38, 33, 28],
+      "mean_slope_pct": 4.4,
+      "max_slope_pct": 13,
+      "relief_m": 33,
+      "mean_elev_m": 39
+    },
+    {
+      "cell_id": "SN-0211",
+      "samples": 9,
+      "elevations": [35, 39, 29, 36, 35, 32, 41, 38, 32],
+      "mean_slope_pct": 1.8,
+      "max_slope_pct": 4.5,
+      "relief_m": 12,
+      "mean_elev_m": 35
+    },
+    {
+      "cell_id": "SN-0212",
+      "samples": 9,
+      "elevations": [45, 40, 29, 54, 50, 44, 53, 43, 45],
+      "mean_slope_pct": 3.5,
+      "max_slope_pct": 8.5,
+      "relief_m": 25,
+      "mean_elev_m": 45
+    },
+    {
+      "cell_id": "SN-0213",
+      "samples": 9,
+      "elevations": [66, 46, 44, 47, 44, 45, 54, 81, 73],
+      "mean_slope_pct": 6.7,
+      "max_slope_pct": 21,
+      "relief_m": 37,
+      "mean_elev_m": 56
+    },
+    {
+      "cell_id": "SN-0214",
+      "samples": 9,
+      "elevations": [56, 90, 102, 58, 85, 87, 55, 92, 61],
+      "mean_slope_pct": 8.1,
+      "max_slope_pct": 16.7,
+      "relief_m": 47,
+      "mean_elev_m": 76
+    },
+    {
+      "cell_id": "SN-0215",
+      "samples": 9,
+      "elevations": [60, 75, 60, 59, 61, 74, 66, 71, 85],
+      "mean_slope_pct": 5.1,
+      "max_slope_pct": 7.9,
+      "relief_m": 26,
+      "mean_elev_m": 68
+    },
+    {
+      "cell_id": "SN-0216",
+      "samples": 9,
+      "elevations": [72, 86, 93, 72, 89, 120, 100, 89, 121],
+      "mean_slope_pct": 7,
+      "max_slope_pct": 15.9,
+      "relief_m": 49,
+      "mean_elev_m": 94
+    },
+    {
+      "cell_id": "SN-0217",
+      "samples": 9,
+      "elevations": [117, 102, 128, 118, 123, 166, 99, 108, 139],
+      "mean_slope_pct": 10.6,
+      "max_slope_pct": 21.5,
+      "relief_m": 67,
+      "mean_elev_m": 122
+    },
+    {
+      "cell_id": "SN-0218",
+      "samples": 9,
+      "elevations": [103, 116, 136, 102, 155, 158, 98, 103, 126],
+      "mean_slope_pct": 11.5,
+      "max_slope_pct": 29.4,
+      "relief_m": 60,
+      "mean_elev_m": 122
+    },
+    {
+      "cell_id": "SN-0219",
+      "samples": 9,
+      "elevations": [119, 97, 110, 130, 133, 131, 128, 140, 146],
+      "mean_slope_pct": 6.5,
+      "max_slope_pct": 20.4,
+      "relief_m": 49,
+      "mean_elev_m": 126
+    },
+    {
+      "cell_id": "SN-0220",
+      "samples": 9,
+      "elevations": [132, 171, 157, 128, 173, 200, 144, 196, 229],
+      "mean_slope_pct": 13.4,
+      "max_slope_pct": 24.3,
+      "relief_m": 101,
+      "mean_elev_m": 170
+    },
+    {
+      "cell_id": "SN-0221",
+      "samples": 9,
+      "elevations": [141, 175, 229, 162, 213, 230, 183, 242, 246],
+      "mean_slope_pct": 14.2,
+      "max_slope_pct": 26.6,
+      "relief_m": 105,
+      "mean_elev_m": 202
+    },
+    {
+      "cell_id": "SN-0222",
+      "samples": 9,
+      "elevations": [200, 248, 258, 243, 264, 305, 281, 303, 299],
+      "mean_slope_pct": 14.4,
+      "max_slope_pct": 26.6,
+      "relief_m": 105,
+      "mean_elev_m": 267
+    },
+    {
+      "cell_id": "SN-0300",
+      "samples": 9,
+      "elevations": [104, 110, 137, 101, 101, 143, 96, 101, 137],
+      "mean_slope_pct": 5.7,
+      "max_slope_pct": 18.9,
+      "relief_m": 47,
+      "mean_elev_m": 114
+    },
+    {
+      "cell_id": "SN-0301",
+      "samples": 9,
+      "elevations": [94, 100, 136, 86, 99, 142, 84, 92, 139],
+      "mean_slope_pct": 7,
+      "max_slope_pct": 21.2,
+      "relief_m": 58,
+      "mean_elev_m": 108
+    },
+    {
+      "cell_id": "SN-0302",
+      "samples": 9,
+      "elevations": [82, 92, 124, 81, 87, 102, 75, 84, 115],
+      "mean_slope_pct": 6.2,
+      "max_slope_pct": 14.4,
+      "relief_m": 49,
+      "mean_elev_m": 94
+    },
+    {
+      "cell_id": "SN-0303",
+      "samples": 9,
+      "elevations": [75, 85, 115, 74, 82, 109, 68, 76, 94],
+      "mean_slope_pct": 5.5,
+      "max_slope_pct": 13.5,
+      "relief_m": 47,
+      "mean_elev_m": 86
+    },
+    {
+      "cell_id": "SN-0304",
+      "samples": 9,
+      "elevations": [68, 78, 106, 68, 74, 110, 68, 78, 121],
+      "mean_slope_pct": 6.1,
+      "max_slope_pct": 19.4,
+      "relief_m": 53,
+      "mean_elev_m": 86
+    },
+    {
+      "cell_id": "SN-0305",
+      "samples": 9,
+      "elevations": [66, 89, 140, 66, 95, 130, 64, 94, 142],
+      "mean_slope_pct": 9.6,
+      "max_slope_pct": 23,
+      "relief_m": 78,
+      "mean_elev_m": 98
+    },
+    {
+      "cell_id": "SN-0306",
+      "samples": 9,
+      "elevations": [72, 82, 141, 72, 96, 124, 70, 128, 134],
+      "mean_slope_pct": 10.5,
+      "max_slope_pct": 26.6,
+      "relief_m": 71,
+      "mean_elev_m": 102
+    },
+    {
+      "cell_id": "SN-0307",
+      "samples": 9,
+      "elevations": [76, 109, 115, 69, 94, 80, 53, 73, 58],
+      "mean_slope_pct": 9.7,
+      "max_slope_pct": 19.8,
+      "relief_m": 62,
+      "mean_elev_m": 81
+    },
+    {
+      "cell_id": "SN-0308",
+      "samples": 9,
+      "elevations": [52, 58, 56, 50, 59, 67, 72, 46, 50],
+      "mean_slope_pct": 5.2,
+      "max_slope_pct": 12.5,
+      "relief_m": 26,
+      "mean_elev_m": 57
+    },
+    {
+      "cell_id": "SN-0309",
+      "samples": 9,
+      "elevations": [87, 52, 44, 98, 74, 89, 67, 83, 68],
+      "mean_slope_pct": 10.8,
+      "max_slope_pct": 25.5,
+      "relief_m": 54,
+      "mean_elev_m": 74
+    },
+    {
+      "cell_id": "SN-0310",
+      "samples": 9,
+      "elevations": [56, 70, 58, 40, 41, 40, 32, 28, 28],
+      "mean_slope_pct": 5.7,
+      "max_slope_pct": 16.4,
+      "relief_m": 42,
+      "mean_elev_m": 44
+    },
+    {
+      "cell_id": "SN-0311",
+      "samples": 9,
+      "elevations": [35, 32, 34, 33, 31, 33, 35, 36, 28],
+      "mean_slope_pct": 1.4,
+      "max_slope_pct": 3.6,
+      "relief_m": 8,
+      "mean_elev_m": 33
+    },
+    {
+      "cell_id": "SN-0312",
+      "samples": 9,
+      "elevations": [33, 37, 34, 39, 35, 46, 48, 38, 31],
+      "mean_slope_pct": 3.7,
+      "max_slope_pct": 8.5,
+      "relief_m": 17,
+      "mean_elev_m": 38
+    },
+    {
+      "cell_id": "SN-0313",
+      "samples": 9,
+      "elevations": [52, 43, 37, 42, 48, 42, 71, 39, 62],
+      "mean_slope_pct": 6.8,
+      "max_slope_pct": 16.4,
+      "relief_m": 34,
+      "mean_elev_m": 48
+    },
+    {
+      "cell_id": "SN-0314",
+      "samples": 9,
+      "elevations": [77, 50, 66, 50, 48, 57, 57, 66, 102],
+      "mean_slope_pct": 8.8,
+      "max_slope_pct": 25.5,
+      "relief_m": 54,
+      "mean_elev_m": 64
+    },
+    {
+      "cell_id": "SN-0315",
+      "samples": 9,
+      "elevations": [57, 72, 116, 74, 92, 128, 90, 123, 149],
+      "mean_slope_pct": 12,
+      "max_slope_pct": 19.8,
+      "relief_m": 92,
+      "mean_elev_m": 100
+    },
+    {
+      "cell_id": "SN-0316",
+      "samples": 9,
+      "elevations": [93, 135, 149, 134, 157, 148, 135, 191, 185],
+      "mean_slope_pct": 12.1,
+      "max_slope_pct": 25.2,
+      "relief_m": 98,
+      "mean_elev_m": 147
+    },
+    {
+      "cell_id": "SN-0317",
+      "samples": 9,
+      "elevations": [134, 212, 194, 168, 162, 181, 146, 160, 202],
+      "mean_slope_pct": 13.3,
+      "max_slope_pct": 35.2,
+      "relief_m": 78,
+      "mean_elev_m": 173
+    },
+    {
+      "cell_id": "SN-0318",
+      "samples": 9,
+      "elevations": [157, 169, 189, 177, 174, 216, 135, 145, 188],
+      "mean_slope_pct": 12,
+      "max_slope_pct": 23.8,
+      "relief_m": 81,
+      "mean_elev_m": 172
+    },
+    {
+      "cell_id": "SN-0319",
+      "samples": 9,
+      "elevations": [122, 155, 187, 125, 149, 203, 173, 168, 207],
+      "mean_slope_pct": 11.6,
+      "max_slope_pct": 27.2,
+      "relief_m": 85,
+      "mean_elev_m": 165
+    },
+    {
+      "cell_id": "SN-0320",
+      "samples": 9,
+      "elevations": [179, 195, 221, 195, 245, 262, 252, 253, 304],
+      "mean_slope_pct": 16.1,
+      "max_slope_pct": 32.3,
+      "relief_m": 125,
+      "mean_elev_m": 234
+    },
+    {
+      "cell_id": "SN-0321",
+      "samples": 9,
+      "elevations": [256, 268, 324, 273, 335, 353, 286, 316, 350],
+      "mean_slope_pct": 14.9,
+      "max_slope_pct": 37.9,
+      "relief_m": 97,
+      "mean_elev_m": 307
+    },
+    {
+      "cell_id": "SN-0400",
+      "samples": 9,
+      "elevations": [165, 230, 329, 178, 252, 314, 168, 252, 277],
+      "mean_slope_pct": 19.9,
+      "max_slope_pct": 44.6,
+      "relief_m": 164,
+      "mean_elev_m": 241
+    },
+    {
+      "cell_id": "SN-0401",
+      "samples": 9,
+      "elevations": [164, 254, 260, 178, 247, 229, 155, 206, 192],
+      "mean_slope_pct": 16.5,
+      "max_slope_pct": 40.6,
+      "relief_m": 105,
+      "mean_elev_m": 209
+    },
+    {
+      "cell_id": "SN-0402",
+      "samples": 9,
+      "elevations": [133, 184, 173, 123, 178, 153, 139, 211, 192],
+      "mean_slope_pct": 14.6,
+      "max_slope_pct": 32.4,
+      "relief_m": 88,
+      "mean_elev_m": 165
+    },
+    {
+      "cell_id": "SN-0403",
+      "samples": 9,
+      "elevations": [130, 202, 187, 114, 159, 172, 108, 123, 151],
+      "mean_slope_pct": 13.5,
+      "max_slope_pct": 32.4,
+      "relief_m": 94,
+      "mean_elev_m": 150
+    },
+    {
+      "cell_id": "SN-0404",
+      "samples": 9,
+      "elevations": [129, 144, 131, 134, 171, 113, 160, 189, 164],
+      "mean_slope_pct": 13.5,
+      "max_slope_pct": 28.9,
+      "relief_m": 76,
+      "mean_elev_m": 148
+    },
+    {
+      "cell_id": "SN-0405",
+      "samples": 9,
+      "elevations": [165, 189, 171, 142, 171, 153, 140, 125, 116],
+      "mean_slope_pct": 11,
+      "max_slope_pct": 26,
+      "relief_m": 73,
+      "mean_elev_m": 152
+    },
+    {
+      "cell_id": "SN-0406",
+      "samples": 9,
+      "elevations": [138, 101, 98, 109, 79, 72, 113, 69, 59],
+      "mean_slope_pct": 9.8,
+      "max_slope_pct": 19.8,
+      "relief_m": 79,
+      "mean_elev_m": 93
+    },
+    {
+      "cell_id": "SN-0407",
+      "samples": 9,
+      "elevations": [119, 68, 53, 95, 83, 53, 59, 59, 49],
+      "mean_slope_pct": 9.3,
+      "max_slope_pct": 23,
+      "relief_m": 70,
+      "mean_elev_m": 71
+    },
+    {
+      "cell_id": "SN-0408",
+      "samples": 9,
+      "elevations": [56, 55, 45, 52, 54, 44, 48, 41, 44],
+      "mean_slope_pct": 2.3,
+      "max_slope_pct": 7.4,
+      "relief_m": 15,
+      "mean_elev_m": 49
+    },
+    {
+      "cell_id": "SN-0409",
+      "samples": 9,
+      "elevations": [47, 39, 41, 59, 38, 40, 57, 38, 38],
+      "mean_slope_pct": 2.8,
+      "max_slope_pct": 9.5,
+      "relief_m": 21,
+      "mean_elev_m": 44
+    },
+    {
+      "cell_id": "SN-0410",
+      "samples": 9,
+      "elevations": [39, 39, 37, 44, 35, 43, 34, 37, 36],
+      "mean_slope_pct": 2.5,
+      "max_slope_pct": 5.7,
+      "relief_m": 10,
+      "mean_elev_m": 38
+    },
+    {
+      "cell_id": "SN-0411",
+      "samples": 9,
+      "elevations": [34, 36, 33, 31, 31, 32, 33, 29, 38],
+      "mean_slope_pct": 1.6,
+      "max_slope_pct": 4.1,
+      "relief_m": 9,
+      "mean_elev_m": 33
+    },
+    {
+      "cell_id": "SN-0412",
+      "samples": 9,
+      "elevations": [33, 42, 44, 41, 41, 39, 23, 31, 33],
+      "mean_slope_pct": 3.1,
+      "max_slope_pct": 10.2,
+      "relief_m": 21,
+      "mean_elev_m": 36
+    },
+    {
+      "cell_id": "SN-0413",
+      "samples": 9,
+      "elevations": [39, 37, 36, 47, 37, 36, 71, 38, 46],
+      "mean_slope_pct": 4.1,
+      "max_slope_pct": 14.9,
+      "relief_m": 35,
+      "mean_elev_m": 43
+    },
+    {
+      "cell_id": "SN-0414",
+      "samples": 9,
+      "elevations": [78, 38, 63, 68, 48, 62, 72, 57, 59],
+      "mean_slope_pct": 6.1,
+      "max_slope_pct": 18,
+      "relief_m": 40,
+      "mean_elev_m": 61
+    },
+    {
+      "cell_id": "SN-0415",
+      "samples": 9,
+      "elevations": [74, 64, 61, 104, 97, 79, 144, 154, 100],
+      "mean_slope_pct": 13.2,
+      "max_slope_pct": 32.3,
+      "relief_m": 93,
+      "mean_elev_m": 97
+    },
+    {
+      "cell_id": "SN-0416",
+      "samples": 9,
+      "elevations": [164, 186, 119, 157, 215, 186, 176, 217, 163],
+      "mean_slope_pct": 17.1,
+      "max_slope_pct": 37.9,
+      "relief_m": 98,
+      "mean_elev_m": 176
+    },
+    {
+      "cell_id": "SN-0417",
+      "samples": 9,
+      "elevations": [192, 197, 152, 217, 209, 178, 231, 242, 193],
+      "mean_slope_pct": 11.5,
+      "max_slope_pct": 22.1,
+      "relief_m": 90,
+      "mean_elev_m": 201
+    },
+    {
+      "cell_id": "SN-0418",
+      "samples": 9,
+      "elevations": [225, 248, 188, 230, 263, 199, 210, 254, 205],
+      "mean_slope_pct": 13.4,
+      "max_slope_pct": 28.8,
+      "relief_m": 75,
+      "mean_elev_m": 225
+    },
+    {
+      "cell_id": "SN-0419",
+      "samples": 9,
+      "elevations": [218, 242, 191, 242, 241, 180, 236, 235, 199],
+      "mean_slope_pct": 9.7,
+      "max_slope_pct": 27.5,
+      "relief_m": 62,
+      "mean_elev_m": 220
+    },
+    {
+      "cell_id": "SN-0420",
+      "samples": 9,
+      "elevations": [246, 258, 187, 281, 264, 220, 346, 277, 224],
+      "mean_slope_pct": 17.4,
+      "max_slope_pct": 36.8,
+      "relief_m": 159,
+      "mean_elev_m": 256
+    },
+    {
+      "cell_id": "SN-0421",
+      "samples": 9,
+      "elevations": [368, 287, 221, 399, 306, 235, 388, 349, 297],
+      "mean_slope_pct": 23.6,
+      "max_slope_pct": 41.9,
+      "relief_m": 178,
+      "mean_elev_m": 317
+    },
+    {
+      "cell_id": "SN-0500",
+      "samples": 9,
+      "elevations": [354, 356, 251, 291, 292, 245, 248, 274, 230],
+      "mean_slope_pct": 18.3,
+      "max_slope_pct": 47.3,
+      "relief_m": 126,
+      "mean_elev_m": 282
+    },
+    {
+      "cell_id": "SN-0501",
+      "samples": 9,
+      "elevations": [233, 250, 225, 208, 204, 217, 193, 193, 207],
+      "mean_slope_pct": 8.2,
+      "max_slope_pct": 26,
+      "relief_m": 57,
+      "mean_elev_m": 214
+    },
+    {
+      "cell_id": "SN-0502",
+      "samples": 9,
+      "elevations": [175, 168, 189, 138, 120, 159, 155, 111, 152],
+      "mean_slope_pct": 13.4,
+      "max_slope_pct": 27.2,
+      "relief_m": 78,
+      "mean_elev_m": 152
+    },
+    {
+      "cell_id": "SN-0503",
+      "samples": 9,
+      "elevations": [159, 110, 139, 150, 127, 98, 157, 121, 87],
+      "mean_slope_pct": 11.8,
+      "max_slope_pct": 23.2,
+      "relief_m": 72,
+      "mean_elev_m": 128
+    },
+    {
+      "cell_id": "SN-0504",
+      "samples": 9,
+      "elevations": [128, 116, 83, 102, 84, 74, 140, 92, 71],
+      "mean_slope_pct": 10.8,
+      "max_slope_pct": 21.6,
+      "relief_m": 69,
+      "mean_elev_m": 99
+    },
+    {
+      "cell_id": "SN-0505",
+      "samples": 9,
+      "elevations": [156, 93, 69, 149, 95, 69, 125, 88, 70],
+      "mean_slope_pct": 10.3,
+      "max_slope_pct": 28.4,
+      "relief_m": 87,
+      "mean_elev_m": 102
+    },
+    {
+      "cell_id": "SN-0506",
+      "samples": 9,
+      "elevations": [115, 76, 77, 80, 63, 69, 61, 62, 60],
+      "mean_slope_pct": 6.5,
+      "max_slope_pct": 19.8,
+      "relief_m": 55,
+      "mean_elev_m": 74
+    },
+    {
+      "cell_id": "SN-0507",
+      "samples": 9,
+      "elevations": [60, 68, 53, 53, 55, 52, 48, 48, 49],
+      "mean_slope_pct": 2.8,
+      "max_slope_pct": 7.4,
+      "relief_m": 20,
+      "mean_elev_m": 54
+    },
+    {
+      "cell_id": "SN-0508",
+      "samples": 9,
+      "elevations": [45, 47, 48, 41, 43, 45, 43, 44, 51],
+      "mean_slope_pct": 1.5,
+      "max_slope_pct": 3.4,
+      "relief_m": 10,
+      "mean_elev_m": 45
+    },
+    {
+      "cell_id": "SN-0509",
+      "samples": 9,
+      "elevations": [41, 44, 57, 40, 55, 79, 39, 68, 85],
+      "mean_slope_pct": 6.3,
+      "max_slope_pct": 13.1,
+      "relief_m": 46,
+      "mean_elev_m": 56
+    },
+    {
+      "cell_id": "SN-0510",
+      "samples": 9,
+      "elevations": [35, 53, 82, 37, 51, 80, 36, 61, 69],
+      "mean_slope_pct": 5.9,
+      "max_slope_pct": 13.1,
+      "relief_m": 47,
+      "mean_elev_m": 56
+    },
+    {
+      "cell_id": "SN-0511",
+      "samples": 9,
+      "elevations": [32, 43, 59, 32, 31, 39, 34, 35, 40],
+      "mean_slope_pct": 3.4,
+      "max_slope_pct": 11.3,
+      "relief_m": 28,
+      "mean_elev_m": 38
+    },
+    {
+      "cell_id": "SN-0512",
+      "samples": 9,
+      "elevations": [41, 37, 41, 50, 37, 38, 30, 31, 31],
+      "mean_slope_pct": 3,
+      "max_slope_pct": 11.3,
+      "relief_m": 20,
+      "mean_elev_m": 37
+    },
+    {
+      "cell_id": "SN-0513",
+      "samples": 9,
+      "elevations": [43, 41, 35, 41, 42, 39, 43, 46, 47],
+      "mean_slope_pct": 1.6,
+      "max_slope_pct": 4.5,
+      "relief_m": 12,
+      "mean_elev_m": 42
+    },
+    {
+      "cell_id": "SN-0514",
+      "samples": 9,
+      "elevations": [68, 61, 61, 87, 98, 83, 61, 104, 71],
+      "mean_slope_pct": 9.9,
+      "max_slope_pct": 21,
+      "relief_m": 43,
+      "mean_elev_m": 77
+    },
+    {
+      "cell_id": "SN-0515",
+      "samples": 9,
+      "elevations": [62, 101, 64, 104, 123, 95, 97, 139, 96],
+      "mean_slope_pct": 13.4,
+      "max_slope_pct": 23.8,
+      "relief_m": 77,
+      "mean_elev_m": 98
+    },
+    {
+      "cell_id": "SN-0516",
+      "samples": 9,
+      "elevations": [118, 137, 90, 161, 121, 79, 142, 100, 77],
+      "mean_slope_pct": 13.3,
+      "max_slope_pct": 24.3,
+      "relief_m": 84,
+      "mean_elev_m": 114
+    },
+    {
+      "cell_id": "SN-0517",
+      "samples": 9,
+      "elevations": [136, 109, 84, 169, 133, 102, 186, 155, 94],
+      "mean_slope_pct": 13.7,
+      "max_slope_pct": 27.5,
+      "relief_m": 102,
+      "mean_elev_m": 130
+    },
+    {
+      "cell_id": "SN-0518",
+      "samples": 9,
+      "elevations": [176, 139, 84, 172, 151, 89, 169, 137, 93],
+      "mean_slope_pct": 11.4,
+      "max_slope_pct": 27.9,
+      "relief_m": 92,
+      "mean_elev_m": 134
+    },
+    {
+      "cell_id": "SN-0519",
+      "samples": 9,
+      "elevations": [164, 129, 93, 163, 131, 92, 172, 131, 99],
+      "mean_slope_pct": 9,
+      "max_slope_pct": 18.5,
+      "relief_m": 80,
+      "mean_elev_m": 130
+    },
+    {
+      "cell_id": "SN-0520",
+      "samples": 9,
+      "elevations": [167, 118, 106, 200, 140, 119, 199, 151, 142],
+      "mean_slope_pct": 12.3,
+      "max_slope_pct": 27,
+      "relief_m": 94,
+      "mean_elev_m": 149
+    },
+    {
+      "cell_id": "SN-0521",
+      "samples": 9,
+      "elevations": [194, 156, 155, 213, 192, 196, 261, 247, 235],
+      "mean_slope_pct": 14.6,
+      "max_slope_pct": 31.1,
+      "relief_m": 106,
+      "mean_elev_m": 205
+    },
+    {
+      "cell_id": "SN-0522",
+      "samples": 9,
+      "elevations": [290, 274, 270, 289, 325, 316, 264, 291, 330],
+      "mean_slope_pct": 13,
+      "max_slope_pct": 28.9,
+      "relief_m": 66,
+      "mean_elev_m": 294
+    },
+    {
+      "cell_id": "SN-0600",
+      "samples": 9,
+      "elevations": [205, 181, 247, 199, 176, 188, 194, 152, 165],
+      "mean_slope_pct": 12.5,
+      "max_slope_pct": 33.4,
+      "relief_m": 95,
+      "mean_elev_m": 190
+    },
+    {
+      "cell_id": "SN-0601",
+      "samples": 9,
+      "elevations": [189, 136, 154, 189, 131, 137, 165, 112, 117],
+      "mean_slope_pct": 11.3,
+      "max_slope_pct": 26.1,
+      "relief_m": 77,
+      "mean_elev_m": 148
+    },
+    {
+      "cell_id": "SN-0602",
+      "samples": 9,
+      "elevations": [151, 113, 114, 124, 97, 128, 127, 92, 140],
+      "mean_slope_pct": 10.4,
+      "max_slope_pct": 21.6,
+      "relief_m": 59,
+      "mean_elev_m": 121
+    },
+    {
+      "cell_id": "SN-0603",
+      "samples": 9,
+      "elevations": [130, 89, 132, 113, 93, 110, 91, 83, 94],
+      "mean_slope_pct": 9.6,
+      "max_slope_pct": 19.4,
+      "relief_m": 49,
+      "mean_elev_m": 104
+    },
+    {
+      "cell_id": "SN-0604",
+      "samples": 9,
+      "elevations": [79, 86, 105, 75, 89, 120, 72, 79, 99],
+      "mean_slope_pct": 6.3,
+      "max_slope_pct": 14,
+      "relief_m": 48,
+      "mean_elev_m": 89
+    },
+    {
+      "cell_id": "SN-0605",
+      "samples": 9,
+      "elevations": [69, 74, 85, 66, 72, 64, 65, 63, 65],
+      "mean_slope_pct": 3,
+      "max_slope_pct": 11.9,
+      "relief_m": 22,
+      "mean_elev_m": 69
+    },
+    {
+      "cell_id": "SN-0606",
+      "samples": 9,
+      "elevations": [65, 61, 65, 69, 61, 70, 61, 52, 70],
+      "mean_slope_pct": 3.2,
+      "max_slope_pct": 8.1,
+      "relief_m": 18,
+      "mean_elev_m": 64
+    },
+    {
+      "cell_id": "SN-0607",
+      "samples": 9,
+      "elevations": [54, 52, 67, 51, 54, 68, 49, 54, 62],
+      "mean_slope_pct": 2.4,
+      "max_slope_pct": 6.8,
+      "relief_m": 19,
+      "mean_elev_m": 57
+    },
+    {
+      "cell_id": "SN-0608",
+      "samples": 9,
+      "elevations": [48, 51, 77, 48, 73, 94, 74, 76, 108],
+      "mean_slope_pct": 8,
+      "max_slope_pct": 14.7,
+      "relief_m": 60,
+      "mean_elev_m": 72
+    },
+    {
+      "cell_id": "SN-0609",
+      "samples": 9,
+      "elevations": [76, 82, 88, 89, 86, 76, 104, 75, 58],
+      "mean_slope_pct": 6.1,
+      "max_slope_pct": 13.1,
+      "relief_m": 46,
+      "mean_elev_m": 82
+    },
+    {
+      "cell_id": "SN-0610",
+      "samples": 9,
+      "elevations": [97, 67, 51, 68, 60, 50, 68, 59, 48],
+      "mean_slope_pct": 5,
+      "max_slope_pct": 16.4,
+      "relief_m": 49,
+      "mean_elev_m": 63
+    },
+    {
+      "cell_id": "SN-0611",
+      "samples": 9,
+      "elevations": [55, 55, 51, 46, 55, 57, 39, 42, 40],
+      "mean_slope_pct": 3.2,
+      "max_slope_pct": 9.6,
+      "relief_m": 18,
+      "mean_elev_m": 49
+    },
+    {
+      "cell_id": "SN-0612",
+      "samples": 9,
+      "elevations": [45, 46, 36, 40, 42, 33, 30, 28, 30],
+      "mean_slope_pct": 2.8,
+      "max_slope_pct": 7.9,
+      "relief_m": 18,
+      "mean_elev_m": 37
+    },
+    {
+      "cell_id": "SN-0613",
+      "samples": 9,
+      "elevations": [32, 32, 41, 38, 43, 38, 38, 46, 41],
+      "mean_slope_pct": 2.4,
+      "max_slope_pct": 6.2,
+      "relief_m": 14,
+      "mean_elev_m": 39
+    },
+    {
+      "cell_id": "SN-0614",
+      "samples": 9,
+      "elevations": [46, 50, 38, 64, 49, 44, 54, 42, 43],
+      "mean_slope_pct": 3.9,
+      "max_slope_pct": 10.2,
+      "relief_m": 26,
+      "mean_elev_m": 48
+    },
+    {
+      "cell_id": "SN-0615",
+      "samples": 9,
+      "elevations": [54, 41, 45, 70, 43, 48, 75, 44, 53],
+      "mean_slope_pct": 4.9,
+      "max_slope_pct": 14,
+      "relief_m": 34,
+      "mean_elev_m": 53
+    },
+    {
+      "cell_id": "SN-0616",
+      "samples": 9,
+      "elevations": [73, 50, 56, 59, 52, 60, 69, 57, 65],
+      "mean_slope_pct": 4.3,
+      "max_slope_pct": 10.4,
+      "relief_m": 23,
+      "mean_elev_m": 60
+    },
+    {
+      "cell_id": "SN-0617",
+      "samples": 9,
+      "elevations": [64, 58, 80, 76, 65, 80, 67, 87, 103],
+      "mean_slope_pct": 6.8,
+      "max_slope_pct": 13,
+      "relief_m": 45,
+      "mean_elev_m": 76
+    },
+    {
+      "cell_id": "SN-0618",
+      "samples": 9,
+      "elevations": [76, 106, 113, 77, 105, 136, 81, 85, 133],
+      "mean_slope_pct": 8,
+      "max_slope_pct": 21.6,
+      "relief_m": 60,
+      "mean_elev_m": 101
+    },
+    {
+      "cell_id": "SN-0619",
+      "samples": 9,
+      "elevations": [78, 88, 126, 99, 136, 125, 115, 167, 170],
+      "mean_slope_pct": 13.3,
+      "max_slope_pct": 27.2,
+      "relief_m": 92,
+      "mean_elev_m": 123
+    },
+    {
+      "cell_id": "SN-0620",
+      "samples": 9,
+      "elevations": [121, 173, 168, 136, 205, 161, 165, 188, 135],
+      "mean_slope_pct": 15.2,
+      "max_slope_pct": 31.1,
+      "relief_m": 84,
+      "mean_elev_m": 161
+    },
+    {
+      "cell_id": "SN-0621",
+      "samples": 9,
+      "elevations": [185, 180, 136, 224, 193, 126, 258, 211, 143],
+      "mean_slope_pct": 16,
+      "max_slope_pct": 30.6,
+      "relief_m": 132,
+      "mean_elev_m": 184
+    },
+    {
+      "cell_id": "SN-0622",
+      "samples": 9,
+      "elevations": [286, 220, 157, 302, 249, 174, 349, 272, 207],
+      "mean_slope_pct": 22.8,
+      "max_slope_pct": 34.7,
+      "relief_m": 192,
+      "mean_elev_m": 246
+    },
+    {
+      "cell_id": "SN-0700",
+      "samples": 9,
+      "elevations": [249, 338, 424, 211, 298, 403, 206, 295, 342],
+      "mean_slope_pct": 26.8,
+      "max_slope_pct": 47.3,
+      "relief_m": 218,
+      "mean_elev_m": 307
+    },
+    {
+      "cell_id": "SN-0701",
+      "samples": 9,
+      "elevations": [194, 277, 314, 171, 221, 264, 142, 176, 243],
+      "mean_slope_pct": 22.4,
+      "max_slope_pct": 37.4,
+      "relief_m": 172,
+      "mean_elev_m": 222
+    },
+    {
+      "cell_id": "SN-0702",
+      "samples": 9,
+      "elevations": [133, 182, 234, 149, 222, 238, 185, 188, 178],
+      "mean_slope_pct": 16.6,
+      "max_slope_pct": 34,
+      "relief_m": 105,
+      "mean_elev_m": 190
+    },
+    {
+      "cell_id": "SN-0703",
+      "samples": 9,
+      "elevations": [157, 161, 148, 121, 154, 113, 115, 148, 124],
+      "mean_slope_pct": 10.3,
+      "max_slope_pct": 20.4,
+      "relief_m": 48,
+      "mean_elev_m": 138
+    },
+    {
+      "cell_id": "SN-0704",
+      "samples": 9,
+      "elevations": [114, 132, 113, 111, 94, 87, 91, 75, 79],
+      "mean_slope_pct": 8.4,
+      "max_slope_pct": 21.5,
+      "relief_m": 57,
+      "mean_elev_m": 100
+    },
+    {
+      "cell_id": "SN-0705",
+      "samples": 9,
+      "elevations": [74, 70, 89, 67, 76, 109, 74, 89, 139],
+      "mean_slope_pct": 8.8,
+      "max_slope_pct": 22.5,
+      "relief_m": 72,
+      "mean_elev_m": 87
+    },
+    {
+      "cell_id": "SN-0706",
+      "samples": 9,
+      "elevations": [80, 109, 138, 91, 125, 104, 83, 100, 87],
+      "mean_slope_pct": 10.6,
+      "max_slope_pct": 19.3,
+      "relief_m": 58,
+      "mean_elev_m": 102
+    },
+    {
+      "cell_id": "SN-0707",
+      "samples": 9,
+      "elevations": [82, 90, 89, 81, 69, 86, 67, 57, 57],
+      "mean_slope_pct": 5.6,
+      "max_slope_pct": 16.4,
+      "relief_m": 33,
+      "mean_elev_m": 75
+    },
+    {
+      "cell_id": "SN-0708",
+      "samples": 9,
+      "elevations": [84, 61, 52, 89, 61, 56, 95, 80, 71],
+      "mean_slope_pct": 5.7,
+      "max_slope_pct": 12.6,
+      "relief_m": 43,
+      "mean_elev_m": 72
+    },
+    {
+      "cell_id": "SN-0709",
+      "samples": 9,
+      "elevations": [84, 103, 83, 63, 67, 87, 60, 62, 54],
+      "mean_slope_pct": 7.6,
+      "max_slope_pct": 20.4,
+      "relief_m": 49,
+      "mean_elev_m": 74
+    },
+    {
+      "cell_id": "SN-0710",
+      "samples": 9,
+      "elevations": [60, 60, 48, 44, 48, 45, 51, 42, 60],
+      "mean_slope_pct": 4.5,
+      "max_slope_pct": 9.1,
+      "relief_m": 18,
+      "mean_elev_m": 51
+    },
+    {
+      "cell_id": "SN-0711",
+      "samples": 9,
+      "elevations": [39, 44, 57, 37, 48, 29, 34, 36, 32],
+      "mean_slope_pct": 4.5,
+      "max_slope_pct": 15.9,
+      "relief_m": 28,
+      "mean_elev_m": 40
+    },
+    {
+      "cell_id": "SN-0712",
+      "samples": 9,
+      "elevations": [34, 43, 27, 34, 35, 34, 34, 33, 37],
+      "mean_slope_pct": 2.1,
+      "max_slope_pct": 7.2,
+      "relief_m": 16,
+      "mean_elev_m": 35
+    },
+    {
+      "cell_id": "SN-0713",
+      "samples": 9,
+      "elevations": [38, 34, 38, 43, 39, 39, 35, 36, 47],
+      "mean_slope_pct": 2.3,
+      "max_slope_pct": 5,
+      "relief_m": 13,
+      "mean_elev_m": 39
+    },
+    {
+      "cell_id": "SN-0714",
+      "samples": 9,
+      "elevations": [40, 38, 44, 54, 52, 43, 49, 51, 46],
+      "mean_slope_pct": 2.8,
+      "max_slope_pct": 7.9,
+      "relief_m": 16,
+      "mean_elev_m": 46
+    },
+    {
+      "cell_id": "SN-0715",
+      "samples": 9,
+      "elevations": [52, 52, 48, 54, 54, 44, 55, 53, 44],
+      "mean_slope_pct": 1.4,
+      "max_slope_pct": 4.5,
+      "relief_m": 11,
+      "mean_elev_m": 51
+    },
+    {
+      "cell_id": "SN-0716",
+      "samples": 9,
+      "elevations": [57, 55, 42, 66, 53, 49, 86, 56, 48],
+      "mean_slope_pct": 4.6,
+      "max_slope_pct": 13.5,
+      "relief_m": 44,
+      "mean_elev_m": 57
+    },
+    {
+      "cell_id": "SN-0717",
+      "samples": 9,
+      "elevations": [103, 62, 47, 108, 63, 47, 137, 84, 52],
+      "mean_slope_pct": 10.5,
+      "max_slope_pct": 23.9,
+      "relief_m": 90,
+      "mean_elev_m": 78
+    },
+    {
+      "cell_id": "SN-0718",
+      "samples": 9,
+      "elevations": [142, 80, 50, 162, 121, 69, 156, 107, 63],
+      "mean_slope_pct": 15.4,
+      "max_slope_pct": 27.9,
+      "relief_m": 112,
+      "mean_elev_m": 106
+    },
+    {
+      "cell_id": "SN-0719",
+      "samples": 9,
+      "elevations": [135, 111, 64, 142, 98, 64, 134, 88, 70],
+      "mean_slope_pct": 10.1,
+      "max_slope_pct": 21.2,
+      "relief_m": 78,
+      "mean_elev_m": 101
+    },
+    {
+      "cell_id": "SN-0720",
+      "samples": 9,
+      "elevations": [131, 81, 71, 122, 75, 108, 109, 94, 137],
+      "mean_slope_pct": 12.8,
+      "max_slope_pct": 22.5,
+      "relief_m": 66,
+      "mean_elev_m": 103
+    },
+    {
+      "cell_id": "SN-0721",
+      "samples": 9,
+      "elevations": [110, 103, 129, 110, 118, 136, 117, 155, 168],
+      "mean_slope_pct": 8.8,
+      "max_slope_pct": 21,
+      "relief_m": 65,
+      "mean_elev_m": 127
+    },
+    {
+      "cell_id": "SN-0722",
+      "samples": 9,
+      "elevations": [125, 192, 191, 156, 205, 250, 202, 249, 286],
+      "mean_slope_pct": 20,
+      "max_slope_pct": 33.4,
+      "relief_m": 161,
+      "mean_elev_m": 206
+    },
+    {
+      "cell_id": "SN-0723",
+      "samples": 9,
+      "elevations": [212, 261, 309, 262, 298, 327, 244, 282, 286],
+      "mean_slope_pct": 16.2,
+      "max_slope_pct": 28.3,
+      "relief_m": 115,
+      "mean_elev_m": 276
+    },
+    {
+      "cell_id": "SN-0800",
+      "samples": 9,
+      "elevations": [388, 294, 228, 394, 303, 222, 356, 306, 232],
+      "mean_slope_pct": 20.5,
+      "max_slope_pct": 42.4,
+      "relief_m": 172,
+      "mean_elev_m": 303
+    },
+    {
+      "cell_id": "SN-0801",
+      "samples": 9,
+      "elevations": [326, 310, 258, 282, 258, 290, 248, 191, 250],
+      "mean_slope_pct": 21.7,
+      "max_slope_pct": 37.9,
+      "relief_m": 135,
+      "mean_elev_m": 268
+    },
+    {
+      "cell_id": "SN-0802",
+      "samples": 9,
+      "elevations": [249, 175, 227, 249, 158, 196, 193, 150, 174],
+      "mean_slope_pct": 18.4,
+      "max_slope_pct": 41,
+      "relief_m": 99,
+      "mean_elev_m": 197
+    },
+    {
+      "cell_id": "SN-0803",
+      "samples": 9,
+      "elevations": [171, 163, 149, 119, 123, 105, 122, 108, 98],
+      "mean_slope_pct": 10.2,
+      "max_slope_pct": 29.4,
+      "relief_m": 73,
+      "mean_elev_m": 129
+    },
+    {
+      "cell_id": "SN-0804",
+      "samples": 9,
+      "elevations": [105, 88, 104, 80, 101, 137, 88, 116, 176],
+      "mean_slope_pct": 13,
+      "max_slope_pct": 27,
+      "relief_m": 96,
+      "mean_elev_m": 111
+    },
+    {
+      "cell_id": "SN-0805",
+      "samples": 9,
+      "elevations": [98, 126, 173, 131, 164, 179, 152, 165, 132],
+      "mean_slope_pct": 13.2,
+      "max_slope_pct": 26.6,
+      "relief_m": 81,
+      "mean_elev_m": 147
+    },
+    {
+      "cell_id": "SN-0806",
+      "samples": 9,
+      "elevations": [128, 150, 140, 93, 126, 143, 77, 90, 143],
+      "mean_slope_pct": 10.9,
+      "max_slope_pct": 23.9,
+      "relief_m": 73,
+      "mean_elev_m": 121
+    },
+    {
+      "cell_id": "SN-0807",
+      "samples": 9,
+      "elevations": [73, 79, 135, 70, 69, 93, 54, 56, 61],
+      "mean_slope_pct": 9,
+      "max_slope_pct": 25.2,
+      "relief_m": 81,
+      "mean_elev_m": 77
+    },
+    {
+      "cell_id": "SN-0808",
+      "samples": 9,
+      "elevations": [53, 52, 56, 46, 42, 50, 58, 64, 41],
+      "mean_slope_pct": 4.8,
+      "max_slope_pct": 12.5,
+      "relief_m": 23,
+      "mean_elev_m": 51
+    },
+    {
+      "cell_id": "SN-0809",
+      "samples": 9,
+      "elevations": [70, 75, 41, 91, 50, 42, 64, 61, 57],
+      "mean_slope_pct": 8.3,
+      "max_slope_pct": 18.5,
+      "relief_m": 50,
+      "mean_elev_m": 61
+    },
+    {
+      "cell_id": "SN-0810",
+      "samples": 9,
+      "elevations": [51, 60, 58, 56, 83, 47, 54, 78, 47],
+      "mean_slope_pct": 7,
+      "max_slope_pct": 16.2,
+      "relief_m": 36,
+      "mean_elev_m": 59
+    },
+    {
+      "cell_id": "SN-0811",
+      "samples": 9,
+      "elevations": [48, 53, 42, 34, 34, 24, 26, 29, 26],
+      "mean_slope_pct": 4.3,
+      "max_slope_pct": 10.8,
+      "relief_m": 29,
+      "mean_elev_m": 35
+    },
+    {
+      "cell_id": "SN-0812",
+      "samples": 9,
+      "elevations": [22, 36, 33, 30, 33, 35, 37, 28, 27],
+      "mean_slope_pct": 2.8,
+      "max_slope_pct": 6.3,
+      "relief_m": 15,
+      "mean_elev_m": 31
+    },
+    {
+      "cell_id": "SN-0813",
+      "samples": 9,
+      "elevations": [39, 30, 28, 44, 30, 28, 42, 31, 47],
+      "mean_slope_pct": 3.3,
+      "max_slope_pct": 10.8,
+      "relief_m": 19,
+      "mean_elev_m": 35
+    },
+    {
+      "cell_id": "SN-0814",
+      "samples": 9,
+      "elevations": [50, 31, 47, 43, 34, 37, 42, 37, 51],
+      "mean_slope_pct": 4.3,
+      "max_slope_pct": 8.6,
+      "relief_m": 20,
+      "mean_elev_m": 41
+    },
+    {
+      "cell_id": "SN-0815",
+      "samples": 9,
+      "elevations": [45, 39, 48, 46, 41, 57, 46, 56, 80],
+      "mean_slope_pct": 5,
+      "max_slope_pct": 13,
+      "relief_m": 41,
+      "mean_elev_m": 51
+    },
+    {
+      "cell_id": "SN-0816",
+      "samples": 9,
+      "elevations": [49, 58, 84, 55, 76, 66, 64, 115, 87],
+      "mean_slope_pct": 10.7,
+      "max_slope_pct": 23,
+      "relief_m": 66,
+      "mean_elev_m": 73
+    },
+    {
+      "cell_id": "SN-0817",
+      "samples": 9,
+      "elevations": [56, 105, 123, 52, 78, 129, 51, 68, 83],
+      "mean_slope_pct": 11,
+      "max_slope_pct": 26,
+      "relief_m": 78,
+      "mean_elev_m": 83
+    },
+    {
+      "cell_id": "SN-0818",
+      "samples": 9,
+      "elevations": [50, 52, 67, 55, 73, 59, 56, 68, 57],
+      "mean_slope_pct": 4.7,
+      "max_slope_pct": 11.9,
+      "relief_m": 23,
+      "mean_elev_m": 60
+    },
+    {
+      "cell_id": "SN-0819",
+      "samples": 9,
+      "elevations": [60, 73, 60, 64, 85, 64, 76, 117, 70],
+      "mean_slope_pct": 9.2,
+      "max_slope_pct": 21.2,
+      "relief_m": 57,
+      "mean_elev_m": 74
+    },
+    {
+      "cell_id": "SN-0820",
+      "samples": 9,
+      "elevations": [87, 121, 85, 110, 115, 75, 129, 91, 104],
+      "mean_slope_pct": 11.5,
+      "max_slope_pct": 18,
+      "relief_m": 54,
+      "mean_elev_m": 102
+    },
+    {
+      "cell_id": "SN-0821",
+      "samples": 9,
+      "elevations": [107, 113, 121, 141, 129, 172, 198, 184, 153],
+      "mean_slope_pct": 15.2,
+      "max_slope_pct": 32.3,
+      "relief_m": 91,
+      "mean_elev_m": 146
+    },
+    {
+      "cell_id": "SN-0822",
+      "samples": 9,
+      "elevations": [208, 208, 141, 235, 184, 152, 254, 213, 160],
+      "mean_slope_pct": 14.7,
+      "max_slope_pct": 30.2,
+      "relief_m": 113,
+      "mean_elev_m": 195
+    },
+    {
+      "cell_id": "SN-0823",
+      "samples": 9,
+      "elevations": [284, 234, 181, 324, 266, 207, 304, 251, 214],
+      "mean_slope_pct": 18.2,
+      "max_slope_pct": 26.6,
+      "relief_m": 143,
+      "mean_elev_m": 252
+    },
+    {
+      "cell_id": "SN-0900",
+      "samples": 9,
+      "elevations": [190, 202, 228, 194, 164, 205, 203, 161, 147],
+      "mean_slope_pct": 12.6,
+      "max_slope_pct": 32.8,
+      "relief_m": 81,
+      "mean_elev_m": 188
+    },
+    {
+      "cell_id": "SN-0901",
+      "samples": 9,
+      "elevations": [227, 189, 134, 281, 223, 146, 274, 252, 148],
+      "mean_slope_pct": 19.8,
+      "max_slope_pct": 46.9,
+      "relief_m": 147,
+      "mean_elev_m": 208
+    },
+    {
+      "cell_id": "SN-0902",
+      "samples": 9,
+      "elevations": [240, 223, 156, 185, 197, 154, 172, 149, 140],
+      "mean_slope_pct": 13.9,
+      "max_slope_pct": 31.1,
+      "relief_m": 100,
+      "mean_elev_m": 180
+    },
+    {
+      "cell_id": "SN-0903",
+      "samples": 9,
+      "elevations": [159, 146, 131, 108, 134, 167, 113, 145, 188],
+      "mean_slope_pct": 12.5,
+      "max_slope_pct": 28.9,
+      "relief_m": 80,
+      "mean_elev_m": 143
+    },
+    {
+      "cell_id": "SN-0904",
+      "samples": 9,
+      "elevations": [126, 173, 199, 171, 212, 207, 201, 198, 211],
+      "mean_slope_pct": 11.7,
+      "max_slope_pct": 25.5,
+      "relief_m": 86,
+      "mean_elev_m": 189
+    },
+    {
+      "cell_id": "SN-0905",
+      "samples": 9,
+      "elevations": [187, 180, 222, 152, 148, 199, 118, 103, 141],
+      "mean_slope_pct": 16.6,
+      "max_slope_pct": 32.8,
+      "relief_m": 119,
+      "mean_elev_m": 161
+    },
+    {
+      "cell_id": "SN-0906",
+      "samples": 9,
+      "elevations": [123, 85, 116, 125, 79, 71, 141, 107, 58],
+      "mean_slope_pct": 12.9,
+      "max_slope_pct": 25.5,
+      "relief_m": 83,
+      "mean_elev_m": 101
+    },
+    {
+      "cell_id": "SN-0907",
+      "samples": 9,
+      "elevations": [128, 114, 60, 95, 95, 54, 59, 60, 46],
+      "mean_slope_pct": 11.1,
+      "max_slope_pct": 24.3,
+      "relief_m": 82,
+      "mean_elev_m": 79
+    },
+    {
+      "cell_id": "SN-0908",
+      "samples": 9,
+      "elevations": [48, 50, 44, 48, 41, 44, 39, 39, 36],
+      "mean_slope_pct": 2.1,
+      "max_slope_pct": 5.1,
+      "relief_m": 14,
+      "mean_elev_m": 43
+    },
+    {
+      "cell_id": "SN-0909",
+      "samples": 9,
+      "elevations": [37, 37, 35, 44, 36, 34, 50, 36, 32],
+      "mean_slope_pct": 1.9,
+      "max_slope_pct": 6.3,
+      "relief_m": 18,
+      "mean_elev_m": 38
+    },
+    {
+      "cell_id": "SN-0910",
+      "samples": 9,
+      "elevations": [41, 38, 36, 41, 45, 56, 55, 47, 51],
+      "mean_slope_pct": 3.5,
+      "max_slope_pct": 11.3,
+      "relief_m": 20,
+      "mean_elev_m": 46
+    },
+    {
+      "cell_id": "SN-0911",
+      "samples": 9,
+      "elevations": [39, 38, 46, 28, 28, 16, 28, 29, 24],
+      "mean_slope_pct": 3.8,
+      "max_slope_pct": 17,
+      "relief_m": 30,
+      "mean_elev_m": 31
+    },
+    {
+      "cell_id": "SN-0912",
+      "samples": 9,
+      "elevations": [31, 31, 21, 34, 25, 22, 26, 28, 25],
+      "mean_slope_pct": 2.1,
+      "max_slope_pct": 4.5,
+      "relief_m": 13,
+      "mean_elev_m": 27
+    },
+    {
+      "cell_id": "SN-0913",
+      "samples": 9,
+      "elevations": [28, 28, 26, 25, 27, 27, 44, 34, 33],
+      "mean_slope_pct": 2.3,
+      "max_slope_pct": 10.8,
+      "relief_m": 19,
+      "mean_elev_m": 30
+    },
+    {
+      "cell_id": "SN-0914",
+      "samples": 9,
+      "elevations": [51, 30, 51, 45, 48, 59, 51, 66, 65],
+      "mean_slope_pct": 5.6,
+      "max_slope_pct": 10.2,
+      "relief_m": 36,
+      "mean_elev_m": 52
+    },
+    {
+      "cell_id": "SN-0915",
+      "samples": 9,
+      "elevations": [62, 74, 80, 63, 71, 87, 109, 104, 87],
+      "mean_slope_pct": 6.7,
+      "max_slope_pct": 26,
+      "relief_m": 47,
+      "mean_elev_m": 82
+    },
+    {
+      "cell_id": "SN-0916",
+      "samples": 9,
+      "elevations": [110, 123, 69, 79, 115, 81, 94, 101, 86],
+      "mean_slope_pct": 10,
+      "max_slope_pct": 24.3,
+      "relief_m": 54,
+      "mean_elev_m": 95
+    },
+    {
+      "cell_id": "SN-0917",
+      "samples": 9,
+      "elevations": [121, 98, 76, 141, 146, 106, 99, 125, 116],
+      "mean_slope_pct": 12.8,
+      "max_slope_pct": 27.2,
+      "relief_m": 70,
+      "mean_elev_m": 114
+    },
+    {
+      "cell_id": "SN-0918",
+      "samples": 9,
+      "elevations": [90, 109, 104, 70, 89, 109, 67, 81, 115],
+      "mean_slope_pct": 7.1,
+      "max_slope_pct": 15.3,
+      "relief_m": 48,
+      "mean_elev_m": 93
+    },
+    {
+      "cell_id": "SN-0919",
+      "samples": 9,
+      "elevations": [66, 81, 106, 70, 100, 123, 69, 86, 108],
+      "mean_slope_pct": 8.3,
+      "max_slope_pct": 13.5,
+      "relief_m": 57,
+      "mean_elev_m": 90
+    },
+    {
+      "cell_id": "SN-0920",
+      "samples": 9,
+      "elevations": [70, 93, 110, 71, 93, 119, 83, 83, 128],
+      "mean_slope_pct": 6.9,
+      "max_slope_pct": 20.3,
+      "relief_m": 58,
+      "mean_elev_m": 94
+    },
+    {
+      "cell_id": "SN-0921",
+      "samples": 9,
+      "elevations": [100, 86, 141, 137, 88, 131, 126, 94, 153],
+      "mean_slope_pct": 13.6,
+      "max_slope_pct": 26.6,
+      "relief_m": 67,
+      "mean_elev_m": 117
+    },
+    {
+      "cell_id": "SN-0922",
+      "samples": 9,
+      "elevations": [113, 92, 155, 117, 93, 134, 146, 106, 137],
+      "mean_slope_pct": 11.6,
+      "max_slope_pct": 28.4,
+      "relief_m": 63,
+      "mean_elev_m": 121
+    },
+    {
+      "cell_id": "SN-0923",
+      "samples": 9,
+      "elevations": [147, 115, 122, 184, 125, 121, 181, 137, 117],
+      "mean_slope_pct": 9.4,
+      "max_slope_pct": 26.6,
+      "relief_m": 69,
+      "mean_elev_m": 139
+    },
+    {
+      "cell_id": "SN-1000",
+      "samples": 9,
+      "elevations": [197, 176, 252, 184, 177, 231, 149, 169, 217],
+      "mean_slope_pct": 12.8,
+      "max_slope_pct": 34.2,
+      "relief_m": 103,
+      "mean_elev_m": 195
+    },
+    {
+      "cell_id": "SN-1001",
+      "samples": 9,
+      "elevations": [146, 172, 202, 118, 144, 146, 114, 108, 114],
+      "mean_slope_pct": 12.3,
+      "max_slope_pct": 31.7,
+      "relief_m": 94,
+      "mean_elev_m": 140
+    },
+    {
+      "cell_id": "SN-1002",
+      "samples": 9,
+      "elevations": [117, 108, 107, 145, 111, 98, 124, 114, 135],
+      "mean_slope_pct": 8.1,
+      "max_slope_pct": 21,
+      "relief_m": 47,
+      "mean_elev_m": 118
+    },
+    {
+      "cell_id": "SN-1003",
+      "samples": 9,
+      "elevations": [132, 128, 122, 178, 163, 109, 220, 167, 103],
+      "mean_slope_pct": 14.3,
+      "max_slope_pct": 28.8,
+      "relief_m": 117,
+      "mean_elev_m": 147
+    },
+    {
+      "cell_id": "SN-1004",
+      "samples": 9,
+      "elevations": [223, 167, 111, 184, 162, 118, 180, 124, 97],
+      "mean_slope_pct": 15.2,
+      "max_slope_pct": 25.2,
+      "relief_m": 126,
+      "mean_elev_m": 152
+    },
+    {
+      "cell_id": "SN-1005",
+      "samples": 9,
+      "elevations": [194, 141, 105, 188, 136, 80, 134, 90, 73],
+      "mean_slope_pct": 16.4,
+      "max_slope_pct": 30.6,
+      "relief_m": 121,
+      "mean_elev_m": 127
+    },
+    {
+      "cell_id": "SN-1006",
+      "samples": 9,
+      "elevations": [115, 72, 71, 81, 53, 83, 58, 52, 60],
+      "mean_slope_pct": 9.6,
+      "max_slope_pct": 19.4,
+      "relief_m": 63,
+      "mean_elev_m": 72
+    },
+    {
+      "cell_id": "SN-1007",
+      "samples": 9,
+      "elevations": [53, 51, 57, 50, 48, 58, 45, 42, 72],
+      "mean_slope_pct": 3.5,
+      "max_slope_pct": 13.5,
+      "relief_m": 30,
+      "mean_elev_m": 53
+    },
+    {
+      "cell_id": "SN-1008",
+      "samples": 9,
+      "elevations": [44, 42, 55, 41, 41, 42, 38, 37, 39],
+      "mean_slope_pct": 2,
+      "max_slope_pct": 7.4,
+      "relief_m": 18,
+      "mean_elev_m": 42
+    },
+    {
+      "cell_id": "SN-1009",
+      "samples": 9,
+      "elevations": [37, 36, 37, 34, 33, 35, 30, 31, 33],
+      "mean_slope_pct": 1.1,
+      "max_slope_pct": 2.3,
+      "relief_m": 7,
+      "mean_elev_m": 34
+    },
+    {
+      "cell_id": "SN-1010",
+      "samples": 9,
+      "elevations": [30, 32, 34, 36, 29, 32, 48, 34, 27],
+      "mean_slope_pct": 2.9,
+      "max_slope_pct": 6.8,
+      "relief_m": 21,
+      "mean_elev_m": 34
+    },
+    {
+      "cell_id": "SN-1011",
+      "samples": 9,
+      "elevations": [40, 27, 27, 27, 20, 20, 26, 30, 27],
+      "mean_slope_pct": 3.1,
+      "max_slope_pct": 7.4,
+      "relief_m": 20,
+      "mean_elev_m": 27
+    },
+    {
+      "cell_id": "SN-1012",
+      "samples": 9,
+      "elevations": [26, 29, 29, 25, 31, 29, 27, 30, 28],
+      "mean_slope_pct": 0.9,
+      "max_slope_pct": 2.7,
+      "relief_m": 6,
+      "mean_elev_m": 28
+    },
+    {
+      "cell_id": "SN-1013",
+      "samples": 9,
+      "elevations": [27, 26, 31, 32, 30, 28, 37, 34, 33],
+      "mean_slope_pct": 1.8,
+      "max_slope_pct": 2.8,
+      "relief_m": 11,
+      "mean_elev_m": 31
+    },
+    {
+      "cell_id": "SN-1014",
+      "samples": 9,
+      "elevations": [60, 38, 34, 46, 47, 37, 66, 47, 36],
+      "mean_slope_pct": 4.7,
+      "max_slope_pct": 11.3,
+      "relief_m": 32,
+      "mean_elev_m": 46
+    },
+    {
+      "cell_id": "SN-1015",
+      "samples": 9,
+      "elevations": [72, 50, 37, 74, 46, 44, 88, 52, 43],
+      "mean_slope_pct": 5.7,
+      "max_slope_pct": 16.2,
+      "relief_m": 51,
+      "mean_elev_m": 56
+    },
+    {
+      "cell_id": "SN-1016",
+      "samples": 9,
+      "elevations": [76, 64, 44, 62, 48, 51, 67, 47, 51],
+      "mean_slope_pct": 4.8,
+      "max_slope_pct": 9.1,
+      "relief_m": 32,
+      "mean_elev_m": 57
+    },
+    {
+      "cell_id": "SN-1017",
+      "samples": 9,
+      "elevations": [75, 48, 56, 86, 53, 55, 94, 61, 53],
+      "mean_slope_pct": 5.8,
+      "max_slope_pct": 14.9,
+      "relief_m": 46,
+      "mean_elev_m": 65
+    },
+    {
+      "cell_id": "SN-1018",
+      "samples": 9,
+      "elevations": [86, 64, 54, 107, 87, 59, 126, 86, 79],
+      "mean_slope_pct": 9,
+      "max_slope_pct": 18,
+      "relief_m": 72,
+      "mean_elev_m": 83
+    },
+    {
+      "cell_id": "SN-1019",
+      "samples": 9,
+      "elevations": [125, 97, 81, 144, 137, 115, 123, 157, 118],
+      "mean_slope_pct": 11.9,
+      "max_slope_pct": 22.7,
+      "relief_m": 76,
+      "mean_elev_m": 122
+    },
+    {
+      "cell_id": "SN-1020",
+      "samples": 9,
+      "elevations": [117, 159, 120, 133, 148, 131, 144, 156, 127],
+      "mean_slope_pct": 8.7,
+      "max_slope_pct": 18.9,
+      "relief_m": 42,
+      "mean_elev_m": 137
+    },
+    {
+      "cell_id": "SN-1021",
+      "samples": 9,
+      "elevations": [164, 150, 117, 165, 173, 109, 189, 179, 125],
+      "mean_slope_pct": 10.6,
+      "max_slope_pct": 28.8,
+      "relief_m": 80,
+      "mean_elev_m": 152
+    },
+    {
+      "cell_id": "SN-1022",
+      "samples": 9,
+      "elevations": [194, 206, 125, 169, 182, 119, 167, 165, 120],
+      "mean_slope_pct": 11.7,
+      "max_slope_pct": 36.5,
+      "relief_m": 87,
+      "mean_elev_m": 161
+    },
+    {
+      "cell_id": "SN-1023",
+      "samples": 9,
+      "elevations": [164, 139, 111, 153, 143, 110, 156, 141, 133],
+      "mean_slope_pct": 6.5,
+      "max_slope_pct": 14.9,
+      "relief_m": 54,
+      "mean_elev_m": 139
+    },
+    {
+      "cell_id": "SN-1102",
+      "samples": 9,
+      "elevations": [104, 113, 105, 99, 105, 114, 97, 130, 130],
+      "mean_slope_pct": 5.5,
+      "max_slope_pct": 14.9,
+      "relief_m": 33,
+      "mean_elev_m": 111
+    },
+    {
+      "cell_id": "SN-1103",
+      "samples": 9,
+      "elevations": [95, 152, 138, 90, 130, 151, 86, 123, 99],
+      "mean_slope_pct": 12.1,
+      "max_slope_pct": 29.4,
+      "relief_m": 66,
+      "mean_elev_m": 118
+    },
+    {
+      "cell_id": "SN-1104",
+      "samples": 9,
+      "elevations": [90, 106, 86, 104, 76, 95, 80, 73, 82],
+      "mean_slope_pct": 8.1,
+      "max_slope_pct": 17,
+      "relief_m": 33,
+      "mean_elev_m": 88
+    },
+    {
+      "cell_id": "SN-1105",
+      "samples": 9,
+      "elevations": [74, 73, 92, 73, 78, 112, 82, 122, 128],
+      "mean_slope_pct": 8.4,
+      "max_slope_pct": 24.9,
+      "relief_m": 55,
+      "mean_elev_m": 93
+    },
+    {
+      "cell_id": "SN-1106",
+      "samples": 9,
+      "elevations": [106, 140, 123, 111, 127, 114, 77, 89, 90],
+      "mean_slope_pct": 9.3,
+      "max_slope_pct": 21.5,
+      "relief_m": 63,
+      "mean_elev_m": 109
+    },
+    {
+      "cell_id": "SN-1107",
+      "samples": 9,
+      "elevations": [59, 77, 72, 62, 69, 50, 47, 67, 43],
+      "mean_slope_pct": 6.2,
+      "max_slope_pct": 12.5,
+      "relief_m": 34,
+      "mean_elev_m": 61
+    },
+    {
+      "cell_id": "SN-1108",
+      "samples": 9,
+      "elevations": [47, 57, 41, 40, 48, 39, 37, 36, 35],
+      "mean_slope_pct": 3.4,
+      "max_slope_pct": 7.2,
+      "relief_m": 22,
+      "mean_elev_m": 42
+    },
+    {
+      "cell_id": "SN-1109",
+      "samples": 9,
+      "elevations": [38, 37, 33, 38, 30, 30, 31, 34, 31],
+      "mean_slope_pct": 1.8,
+      "max_slope_pct": 4,
+      "relief_m": 8,
+      "mean_elev_m": 34
+    },
+    {
+      "cell_id": "SN-1110",
+      "samples": 9,
+      "elevations": [32, 26, 21, 26, 23, 25, 38, 34, 24],
+      "mean_slope_pct": 2.9,
+      "max_slope_pct": 6.8,
+      "relief_m": 17,
+      "mean_elev_m": 28
+    },
+    {
+      "cell_id": "SN-1111",
+      "samples": 9,
+      "elevations": [28, 28, 30, 23, 22, 16, 26, 27, 26],
+      "mean_slope_pct": 2.4,
+      "max_slope_pct": 7.9,
+      "relief_m": 14,
+      "mean_elev_m": 25
+    },
+    {
+      "cell_id": "SN-1112",
+      "samples": 9,
+      "elevations": [24, 26, 25, 26, 26, 28, 25, 32, 31],
+      "mean_slope_pct": 1.2,
+      "max_slope_pct": 3.4,
+      "relief_m": 8,
+      "mean_elev_m": 27
+    },
+    {
+      "cell_id": "SN-1113",
+      "samples": 9,
+      "elevations": [27, 28, 36, 30, 29, 32, 34, 33, 45],
+      "mean_slope_pct": 2.3,
+      "max_slope_pct": 7.4,
+      "relief_m": 18,
+      "mean_elev_m": 33
+    },
+    {
+      "cell_id": "SN-1114",
+      "samples": 9,
+      "elevations": [32, 32, 39, 31, 34, 42, 39, 35, 34],
+      "mean_slope_pct": 1.9,
+      "max_slope_pct": 4.5,
+      "relief_m": 11,
+      "mean_elev_m": 35
+    },
+    {
+      "cell_id": "SN-1115",
+      "samples": 9,
+      "elevations": [38, 35, 37, 43, 53, 46, 48, 48, 42],
+      "mean_slope_pct": 3.2,
+      "max_slope_pct": 10.2,
+      "relief_m": 18,
+      "mean_elev_m": 43
+    },
+    {
+      "cell_id": "SN-1116",
+      "samples": 9,
+      "elevations": [58, 48, 45, 80, 56, 58, 62, 71, 72],
+      "mean_slope_pct": 6.1,
+      "max_slope_pct": 12.5,
+      "relief_m": 35,
+      "mean_elev_m": 61
+    },
+    {
+      "cell_id": "SN-1117",
+      "samples": 9,
+      "elevations": [68, 80, 83, 72, 109, 95, 54, 103, 99],
+      "mean_slope_pct": 7.9,
+      "max_slope_pct": 22.1,
+      "relief_m": 55,
+      "mean_elev_m": 85
+    },
+    {
+      "cell_id": "SN-1118",
+      "samples": 9,
+      "elevations": [54, 76, 88, 58, 71, 86, 59, 89, 118],
+      "mean_slope_pct": 7.5,
+      "max_slope_pct": 18.1,
+      "relief_m": 64,
+      "mean_elev_m": 78
+    },
+    {
+      "cell_id": "SN-1119",
+      "samples": 9,
+      "elevations": [61, 82, 109, 83, 62, 79, 95, 78, 77],
+      "mean_slope_pct": 8.7,
+      "max_slope_pct": 17,
+      "relief_m": 48,
+      "mean_elev_m": 81
+    },
+    {
+      "cell_id": "SN-1120",
+      "samples": 9,
+      "elevations": [96, 75, 84, 121, 77, 83, 102, 71, 86],
+      "mean_slope_pct": 7.4,
+      "max_slope_pct": 19.8,
+      "relief_m": 50,
+      "mean_elev_m": 88
+    },
+    {
+      "cell_id": "SN-1121",
+      "samples": 9,
+      "elevations": [100, 72, 91, 89, 78, 91, 103, 82, 81],
+      "mean_slope_pct": 5.6,
+      "max_slope_pct": 12.6,
+      "relief_m": 31,
+      "mean_elev_m": 87
+    },
+    {
+      "cell_id": "SN-1122",
+      "samples": 9,
+      "elevations": [103, 82, 83, 105, 92, 90, 99, 99, 101],
+      "mean_slope_pct": 3.5,
+      "max_slope_pct": 9.5,
+      "relief_m": 23,
+      "mean_elev_m": 95
+    },
+    {
+      "cell_id": "SN-1123",
+      "samples": 9,
+      "elevations": [99, 105, 105, 110, 117, 112, 129, 120, 126],
+      "mean_slope_pct": 4.4,
+      "max_slope_pct": 10.8,
+      "relief_m": 30,
+      "mean_elev_m": 114
+    },
+    {
+      "cell_id": "SN-1203",
+      "samples": 9,
+      "elevations": [161, 143, 165, 121, 133, 187, 102, 162, 217],
+      "mean_slope_pct": 15.4,
+      "max_slope_pct": 27,
+      "relief_m": 115,
+      "mean_elev_m": 155
+    },
+    {
+      "cell_id": "SN-1204",
+      "samples": 9,
+      "elevations": [107, 170, 248, 122, 165, 239, 96, 157, 197],
+      "mean_slope_pct": 18.4,
+      "max_slope_pct": 35.2,
+      "relief_m": 152,
+      "mean_elev_m": 167
+    },
+    {
+      "cell_id": "SN-1205",
+      "samples": 9,
+      "elevations": [104, 141, 176, 106, 113, 140, 93, 97, 121],
+      "mean_slope_pct": 10.4,
+      "max_slope_pct": 20.4,
+      "relief_m": 83,
+      "mean_elev_m": 121
+    },
+    {
+      "cell_id": "SN-1206",
+      "samples": 9,
+      "elevations": [91, 87, 112, 98, 85, 127, 91, 64, 118],
+      "mean_slope_pct": 9.1,
+      "max_slope_pct": 24.3,
+      "relief_m": 63,
+      "mean_elev_m": 97
+    },
+    {
+      "cell_id": "SN-1207",
+      "samples": 9,
+      "elevations": [70, 60, 103, 51, 47, 70, 44, 44, 53],
+      "mean_slope_pct": 7.7,
+      "max_slope_pct": 19.4,
+      "relief_m": 59,
+      "mean_elev_m": 60
+    },
+    {
+      "cell_id": "SN-1208",
+      "samples": 9,
+      "elevations": [41, 60, 38, 39, 50, 37, 35, 35, 28],
+      "mean_slope_pct": 4.6,
+      "max_slope_pct": 9.9,
+      "relief_m": 32,
+      "mean_elev_m": 40
+    },
+    {
+      "cell_id": "SN-1209",
+      "samples": 9,
+      "elevations": [28, 29, 26, 29, 28, 26, 29, 30, 22],
+      "mean_slope_pct": 1,
+      "max_slope_pct": 3.6,
+      "relief_m": 8,
+      "mean_elev_m": 27
+    },
+    {
+      "cell_id": "SN-1210",
+      "samples": 9,
+      "elevations": [23, 22, 17, 28, 22, 26, 26, 36, 26],
+      "mean_slope_pct": 2.8,
+      "max_slope_pct": 7.9,
+      "relief_m": 19,
+      "mean_elev_m": 25
+    },
+    {
+      "cell_id": "SN-1211",
+      "samples": 9,
+      "elevations": [23, 19, 23, 20, 25, 23, 22, 16, 20],
+      "mean_slope_pct": 2,
+      "max_slope_pct": 5.1,
+      "relief_m": 9,
+      "mean_elev_m": 21
+    },
+    {
+      "cell_id": "SN-1212",
+      "samples": 9,
+      "elevations": [25, 37, 26, 31, 32, 30, 37, 37, 29],
+      "mean_slope_pct": 2.6,
+      "max_slope_pct": 5.4,
+      "relief_m": 12,
+      "mean_elev_m": 32
+    },
+    {
+      "cell_id": "SN-1213",
+      "samples": 9,
+      "elevations": [56, 40, 30, 44, 42, 36, 51, 50, 34],
+      "mean_slope_pct": 3.7,
+      "max_slope_pct": 7.2,
+      "relief_m": 26,
+      "mean_elev_m": 43
+    },
+    {
+      "cell_id": "SN-1214",
+      "samples": 9,
+      "elevations": [45, 46, 34, 59, 48, 35, 48, 57, 49],
+      "mean_slope_pct": 4.4,
+      "max_slope_pct": 7.9,
+      "relief_m": 25,
+      "mean_elev_m": 47
+    },
+    {
+      "cell_id": "SN-1215",
+      "samples": 9,
+      "elevations": [53, 61, 58, 43, 78, 70, 41, 48, 73],
+      "mean_slope_pct": 6.7,
+      "max_slope_pct": 17,
+      "relief_m": 37,
+      "mean_elev_m": 58
+    },
+    {
+      "cell_id": "SN-1216",
+      "samples": 9,
+      "elevations": [43, 42, 68, 54, 45, 48, 72, 57, 48],
+      "mean_slope_pct": 5.4,
+      "max_slope_pct": 11.7,
+      "relief_m": 30,
+      "mean_elev_m": 53
+    },
+    {
+      "cell_id": "SN-1217",
+      "samples": 9,
+      "elevations": [82, 63, 52, 83, 64, 57, 104, 86, 69],
+      "mean_slope_pct": 6.3,
+      "max_slope_pct": 12.5,
+      "relief_m": 52,
+      "mean_elev_m": 73
+    },
+    {
+      "cell_id": "SN-1218",
+      "samples": 9,
+      "elevations": [106, 96, 63, 110, 136, 105, 119, 118, 116],
+      "mean_slope_pct": 9.7,
+      "max_slope_pct": 23.8,
+      "relief_m": 73,
+      "mean_elev_m": 108
+    },
+    {
+      "cell_id": "SN-1219",
+      "samples": 9,
+      "elevations": [107, 109, 119, 87, 94, 116, 97, 91, 106],
+      "mean_slope_pct": 5.2,
+      "max_slope_pct": 11.3,
+      "relief_m": 32,
+      "mean_elev_m": 103
+    },
+    {
+      "cell_id": "SN-1220",
+      "samples": 9,
+      "elevations": [111, 103, 102, 100, 136, 115, 98, 123, 131],
+      "mean_slope_pct": 7.9,
+      "max_slope_pct": 18.7,
+      "relief_m": 38,
+      "mean_elev_m": 113
+    },
+    {
+      "cell_id": "SN-1221",
+      "samples": 9,
+      "elevations": [101, 121, 129, 103, 123, 137, 93, 104, 133],
+      "mean_slope_pct": 6,
+      "max_slope_pct": 13.1,
+      "relief_m": 44,
+      "mean_elev_m": 116
+    },
+    {
+      "cell_id": "SN-1222",
+      "samples": 9,
+      "elevations": [86, 105, 133, 89, 108, 115, 108, 96, 113],
+      "mean_slope_pct": 6.5,
+      "max_slope_pct": 12.6,
+      "relief_m": 47,
+      "mean_elev_m": 106
+    },
+    {
+      "cell_id": "SN-1223",
+      "samples": 9,
+      "elevations": [113, 101, 105, 120, 128, 113, 123, 171, 152],
+      "mean_slope_pct": 10,
+      "max_slope_pct": 24.3,
+      "relief_m": 70,
+      "mean_elev_m": 125
+    },
+    {
+      "cell_id": "SN-1305",
+      "samples": 9,
+      "elevations": [180, 235, 283, 158, 219, 302, 152, 211, 283],
+      "mean_slope_pct": 18.4,
+      "max_slope_pct": 37.4,
+      "relief_m": 150,
+      "mean_elev_m": 225
+    },
+    {
+      "cell_id": "SN-1306",
+      "samples": 9,
+      "elevations": [135, 197, 267, 157, 173, 215, 134, 132, 164],
+      "mean_slope_pct": 18.5,
+      "max_slope_pct": 31.5,
+      "relief_m": 135,
+      "mean_elev_m": 175
+    },
+    {
+      "cell_id": "SN-1307",
+      "samples": 9,
+      "elevations": [117, 113, 143, 69, 84, 100, 51, 45, 66],
+      "mean_slope_pct": 13.4,
+      "max_slope_pct": 27.2,
+      "relief_m": 98,
+      "mean_elev_m": 88
+    },
+    {
+      "cell_id": "SN-1308",
+      "samples": 9,
+      "elevations": [44, 40, 54, 38, 35, 37, 30, 27, 31],
+      "mean_slope_pct": 3.5,
+      "max_slope_pct": 9.6,
+      "relief_m": 27,
+      "mean_elev_m": 37
+    },
+    {
+      "cell_id": "SN-1309",
+      "samples": 9,
+      "elevations": [29, 26, 30, 23, 25, 25, 20, 26, 26],
+      "mean_slope_pct": 1.4,
+      "max_slope_pct": 3.4,
+      "relief_m": 10,
+      "mean_elev_m": 26
+    },
+    {
+      "cell_id": "SN-1310",
+      "samples": 9,
+      "elevations": [23, 21, 23, 31, 20, 24, 23, 23, 20],
+      "mean_slope_pct": 2,
+      "max_slope_pct": 5,
+      "relief_m": 11,
+      "mean_elev_m": 23
+    },
+    {
+      "cell_id": "SN-1311",
+      "samples": 9,
+      "elevations": [24, 20, 10, 25, 12, 11, 22, 39, 22],
+      "mean_slope_pct": 4.7,
+      "max_slope_pct": 15.3,
+      "relief_m": 29,
+      "mean_elev_m": 21
+    },
+    {
+      "cell_id": "SN-1312",
+      "samples": 9,
+      "elevations": [25, 56, 24, 32, 53, 27, 30, 47, 37],
+      "mean_slope_pct": 6.6,
+      "max_slope_pct": 14.4,
+      "relief_m": 32,
+      "mean_elev_m": 37
+    },
+    {
+      "cell_id": "SN-1313",
+      "samples": 9,
+      "elevations": [31, 40, 36, 36, 44, 57, 36, 50, 56],
+      "mean_slope_pct": 3.8,
+      "max_slope_pct": 11.9,
+      "relief_m": 26,
+      "mean_elev_m": 43
+    },
+    {
+      "cell_id": "SN-1314",
+      "samples": 9,
+      "elevations": [36, 45, 56, 35, 47, 53, 40, 40, 49],
+      "mean_slope_pct": 2.8,
+      "max_slope_pct": 5.4,
+      "relief_m": 21,
+      "mean_elev_m": 45
+    },
+    {
+      "cell_id": "SN-1315",
+      "samples": 9,
+      "elevations": [48, 40, 50, 58, 44, 56, 81, 49, 64],
+      "mean_slope_pct": 6.1,
+      "max_slope_pct": 14.4,
+      "relief_m": 41,
+      "mean_elev_m": 54
+    },
+    {
+      "cell_id": "SN-1316",
+      "samples": 9,
+      "elevations": [80, 50, 62, 70, 60, 54, 50, 72, 54],
+      "mean_slope_pct": 6.5,
+      "max_slope_pct": 13.5,
+      "relief_m": 30,
+      "mean_elev_m": 61
+    },
+    {
+      "cell_id": "SN-1317",
+      "samples": 9,
+      "elevations": [52, 71, 66, 51, 58, 79, 53, 53, 84],
+      "mean_slope_pct": 5,
+      "max_slope_pct": 14,
+      "relief_m": 33,
+      "mean_elev_m": 63
+    },
+    {
+      "cell_id": "SN-1318",
+      "samples": 9,
+      "elevations": [51, 56, 78, 72, 62, 68, 68, 57, 60],
+      "mean_slope_pct": 4.7,
+      "max_slope_pct": 11.9,
+      "relief_m": 27,
+      "mean_elev_m": 64
+    },
+    {
+      "cell_id": "SN-1319",
+      "samples": 9,
+      "elevations": [84, 59, 61, 87, 83, 67, 102, 90, 75],
+      "mean_slope_pct": 5.8,
+      "max_slope_pct": 13.6,
+      "relief_m": 43,
+      "mean_elev_m": 79
+    },
+    {
+      "cell_id": "SN-1320",
+      "samples": 9,
+      "elevations": [111, 108, 77, 108, 122, 79, 118, 118, 94],
+      "mean_slope_pct": 6.6,
+      "max_slope_pct": 19.4,
+      "relief_m": 45,
+      "mean_elev_m": 104
+    },
+    {
+      "cell_id": "SN-1321",
+      "samples": 9,
+      "elevations": [121, 117, 99, 143, 122, 121, 144, 134, 124],
+      "mean_slope_pct": 5.5,
+      "max_slope_pct": 12.5,
+      "relief_m": 45,
+      "mean_elev_m": 125
+    },
+    {
+      "cell_id": "SN-1322",
+      "samples": 9,
+      "elevations": [137, 140, 125, 118, 136, 159, 124, 162, 183],
+      "mean_slope_pct": 9.8,
+      "max_slope_pct": 19.3,
+      "relief_m": 65,
+      "mean_elev_m": 143
+    },
+    {
+      "cell_id": "SN-1323",
+      "samples": 9,
+      "elevations": [115, 159, 168, 116, 116, 134, 143, 147, 133],
+      "mean_slope_pct": 9.8,
+      "max_slope_pct": 24.3,
+      "relief_m": 53,
+      "mean_elev_m": 137
+    },
+    {
+      "cell_id": "SN-1406",
+      "samples": 9,
+      "elevations": [277, 217, 229, 236, 178, 180, 188, 149, 123],
+      "mean_slope_pct": 19.8,
+      "max_slope_pct": 32.3,
+      "relief_m": 154,
+      "mean_elev_m": 197
+    },
+    {
+      "cell_id": "SN-1407",
+      "samples": 9,
+      "elevations": [150, 151, 97, 107, 102, 75, 80, 79, 62],
+      "mean_slope_pct": 12.3,
+      "max_slope_pct": 27.7,
+      "relief_m": 89,
+      "mean_elev_m": 100
+    },
+    {
+      "cell_id": "SN-1408",
+      "samples": 9,
+      "elevations": [62, 74, 54, 41, 55, 44, 30, 33, 32],
+      "mean_slope_pct": 6.8,
+      "max_slope_pct": 12.5,
+      "relief_m": 44,
+      "mean_elev_m": 47
+    },
+    {
+      "cell_id": "SN-1409",
+      "samples": 9,
+      "elevations": [27, 29, 29, 27, 26, 26, 33, 30, 23],
+      "mean_slope_pct": 1.4,
+      "max_slope_pct": 3.4,
+      "relief_m": 10,
+      "mean_elev_m": 28
+    },
+    {
+      "cell_id": "SN-1410",
+      "samples": 9,
+      "elevations": [23, 18, 26, 27, 18, 25, 15, 23, 21],
+      "mean_slope_pct": 2.7,
+      "max_slope_pct": 6.8,
+      "relief_m": 12,
+      "mean_elev_m": 22
+    },
+    {
+      "cell_id": "SN-1411",
+      "samples": 9,
+      "elevations": [7, 12, 18, 15, 24, 13, 20, 18, 23],
+      "mean_slope_pct": 3.6,
+      "max_slope_pct": 6.8,
+      "relief_m": 17,
+      "mean_elev_m": 17
+    },
+    {
+      "cell_id": "SN-1412",
+      "samples": 9,
+      "elevations": [24, 34, 21, 57, 80, 67, 48, 61, 51],
+      "mean_slope_pct": 11.1,
+      "max_slope_pct": 26,
+      "relief_m": 59,
+      "mean_elev_m": 49
+    },
+    {
+      "cell_id": "SN-1413",
+      "samples": 9,
+      "elevations": [36, 47, 49, 49, 51, 50, 62, 82, 76],
+      "mean_slope_pct": 5.7,
+      "max_slope_pct": 17.6,
+      "relief_m": 46,
+      "mean_elev_m": 56
+    },
+    {
+      "cell_id": "SN-1414",
+      "samples": 9,
+      "elevations": [68, 99, 105, 66, 86, 101, 53, 67, 92],
+      "mean_slope_pct": 7,
+      "max_slope_pct": 14,
+      "relief_m": 52,
+      "mean_elev_m": 82
+    },
+    {
+      "cell_id": "SN-1415",
+      "samples": 9,
+      "elevations": [55, 78, 92, 68, 94, 113, 73, 83, 110],
+      "mean_slope_pct": 7.7,
+      "max_slope_pct": 12.2,
+      "relief_m": 58,
+      "mean_elev_m": 85
+    },
+    {
+      "cell_id": "SN-1416",
+      "samples": 9,
+      "elevations": [79, 92, 103, 69, 85, 91, 53, 63, 81],
+      "mean_slope_pct": 6.4,
+      "max_slope_pct": 12.5,
+      "relief_m": 50,
+      "mean_elev_m": 80
+    },
+    {
+      "cell_id": "SN-1417",
+      "samples": 9,
+      "elevations": [58, 60, 70, 82, 96, 83, 88, 118, 100],
+      "mean_slope_pct": 8.8,
+      "max_slope_pct": 20.4,
+      "relief_m": 60,
+      "mean_elev_m": 84
+    },
+    {
+      "cell_id": "SN-1418",
+      "samples": 9,
+      "elevations": [79, 108, 106, 71, 95, 105, 61, 76, 96],
+      "mean_slope_pct": 6.6,
+      "max_slope_pct": 13.1,
+      "relief_m": 47,
+      "mean_elev_m": 89
+    },
+    {
+      "cell_id": "SN-1419",
+      "samples": 9,
+      "elevations": [60, 67, 87, 66, 61, 66, 73, 78, 72],
+      "mean_slope_pct": 4.8,
+      "max_slope_pct": 11.9,
+      "relief_m": 27,
+      "mean_elev_m": 70
+    },
+    {
+      "cell_id": "SN-1420",
+      "samples": 9,
+      "elevations": [73, 92, 78, 76, 87, 111, 84, 85, 115],
+      "mean_slope_pct": 6.3,
+      "max_slope_pct": 18.7,
+      "relief_m": 42,
+      "mean_elev_m": 89
+    },
+    {
+      "cell_id": "SN-1421",
+      "samples": 9,
+      "elevations": [91, 87, 119, 98, 92, 122, 108, 99, 129],
+      "mean_slope_pct": 6,
+      "max_slope_pct": 14.4,
+      "relief_m": 42,
+      "mean_elev_m": 105
+    },
+    {
+      "cell_id": "SN-1422",
+      "samples": 9,
+      "elevations": [123, 103, 127, 148, 122, 125, 181, 149, 179],
+      "mean_slope_pct": 12.6,
+      "max_slope_pct": 30.6,
+      "relief_m": 78,
+      "mean_elev_m": 140
+    },
+    {
+      "cell_id": "SN-1423",
+      "samples": 9,
+      "elevations": [190, 175, 209, 166, 211, 252, 136, 175, 223],
+      "mean_slope_pct": 17.7,
+      "max_slope_pct": 24.3,
+      "relief_m": 116,
+      "mean_elev_m": 193
+    },
+    {
+      "cell_id": "SN-1506",
+      "samples": 9,
+      "elevations": [247, 220, 174, 199, 183, 194, 135, 147, 189],
+      "mean_slope_pct": 15.7,
+      "max_slope_pct": 36.2,
+      "relief_m": 112,
+      "mean_elev_m": 188
+    },
+    {
+      "cell_id": "SN-1507",
+      "samples": 9,
+      "elevations": [98, 125, 167, 68, 91, 136, 49, 96, 94],
+      "mean_slope_pct": 14.6,
+      "max_slope_pct": 23.8,
+      "relief_m": 118,
+      "mean_elev_m": 103
+    },
+    {
+      "cell_id": "SN-1508",
+      "samples": 9,
+      "elevations": [48, 90, 79, 42, 77, 64, 48, 61, 36],
+      "mean_slope_pct": 9.2,
+      "max_slope_pct": 18.9,
+      "relief_m": 54,
+      "mean_elev_m": 61
+    },
+    {
+      "cell_id": "SN-1509",
+      "samples": 9,
+      "elevations": [40, 47, 28, 24, 25, 25, 25, 25, 24],
+      "mean_slope_pct": 3.1,
+      "max_slope_pct": 12.5,
+      "relief_m": 23,
+      "mean_elev_m": 29
+    },
+    {
+      "cell_id": "SN-1510",
+      "samples": 9,
+      "elevations": [30, 26, 24, 19, 24, 24, 18, 22, 11],
+      "mean_slope_pct": 2.3,
+      "max_slope_pct": 7.4,
+      "relief_m": 19,
+      "mean_elev_m": 22
+    },
+    {
+      "cell_id": "SN-1511",
+      "samples": 9,
+      "elevations": [21, 18, 1, 19, 22, 10, 22, 21, 46],
+      "mean_slope_pct": 4.9,
+      "max_slope_pct": 20.4,
+      "relief_m": 45,
+      "mean_elev_m": 20
+    },
+    {
+      "cell_id": "SN-1512",
+      "samples": 9,
+      "elevations": [23, 22, 66, 68, 73, 91, 58, 54, 65],
+      "mean_slope_pct": 11.4,
+      "max_slope_pct": 28.9,
+      "relief_m": 69,
+      "mean_elev_m": 58
+    },
+    {
+      "cell_id": "SN-1513",
+      "samples": 9,
+      "elevations": [48, 48, 46, 50, 40, 32, 69, 69, 41],
+      "mean_slope_pct": 5.6,
+      "max_slope_pct": 16.4,
+      "relief_m": 37,
+      "mean_elev_m": 49
+    },
+    {
+      "cell_id": "SN-1514",
+      "samples": 9,
+      "elevations": [79, 72, 44, 109, 76, 62, 103, 102, 86],
+      "mean_slope_pct": 8.8,
+      "max_slope_pct": 17,
+      "relief_m": 65,
+      "mean_elev_m": 81
+    },
+    {
+      "cell_id": "SN-1515",
+      "samples": 9,
+      "elevations": [103, 129, 106, 128, 167, 162, 118, 149, 159],
+      "mean_slope_pct": 12.1,
+      "max_slope_pct": 31.7,
+      "relief_m": 64,
+      "mean_elev_m": 136
+    },
+    {
+      "cell_id": "SN-1516",
+      "samples": 9,
+      "elevations": [112, 147, 165, 108, 153, 133, 102, 112, 109],
+      "mean_slope_pct": 10.3,
+      "max_slope_pct": 23.2,
+      "relief_m": 63,
+      "mean_elev_m": 127
+    },
+    {
+      "cell_id": "SN-1517",
+      "samples": 9,
+      "elevations": [83, 98, 111, 74, 102, 131, 91, 87, 103],
+      "mean_slope_pct": 8.3,
+      "max_slope_pct": 15.9,
+      "relief_m": 57,
+      "mean_elev_m": 98
+    },
+    {
+      "cell_id": "SN-1518",
+      "samples": 9,
+      "elevations": [90, 92, 110, 105, 113, 121, 116, 146, 123],
+      "mean_slope_pct": 7.7,
+      "max_slope_pct": 18.7,
+      "relief_m": 56,
+      "mean_elev_m": 113
+    },
+    {
+      "cell_id": "SN-1519",
+      "samples": 9,
+      "elevations": [100, 118, 134, 74, 86, 126, 69, 81, 85],
+      "mean_slope_pct": 9.4,
+      "max_slope_pct": 23.2,
+      "relief_m": 65,
+      "mean_elev_m": 97
+    },
+    {
+      "cell_id": "SN-1520",
+      "samples": 9,
+      "elevations": [75, 75, 80, 107, 89, 80, 113, 124, 108],
+      "mean_slope_pct": 7.6,
+      "max_slope_pct": 19.8,
+      "relief_m": 49,
+      "mean_elev_m": 95
+    },
+    {
+      "cell_id": "SN-1521",
+      "samples": 9,
+      "elevations": [122, 144, 121, 131, 153, 137, 148, 159, 145],
+      "mean_slope_pct": 7.1,
+      "max_slope_pct": 10.4,
+      "relief_m": 38,
+      "mean_elev_m": 140
+    },
+    {
+      "cell_id": "SN-1522",
+      "samples": 9,
+      "elevations": [145, 163, 162, 135, 182, 192, 157, 190, 240],
+      "mean_slope_pct": 12.4,
+      "max_slope_pct": 27.2,
+      "relief_m": 105,
+      "mean_elev_m": 174
+    },
+    {
+      "cell_id": "SN-1523",
+      "samples": 9,
+      "elevations": [194, 218, 272, 264, 278, 343, 244, 307, 380],
+      "mean_slope_pct": 24.5,
+      "max_slope_pct": 40.2,
+      "relief_m": 186,
+      "mean_elev_m": 278
+    },
+    {
+      "cell_id": "SN-1608",
+      "samples": 9,
+      "elevations": [105, 86, 50, 76, 57, 42, 50, 54, 29],
+      "mean_slope_pct": 9.5,
+      "max_slope_pct": 16.4,
+      "relief_m": 76,
+      "mean_elev_m": 61
+    },
+    {
+      "cell_id": "SN-1609",
+      "samples": 9,
+      "elevations": [34, 43, 25, 24, 26, 22, 25, 22, 22],
+      "mean_slope_pct": 3,
+      "max_slope_pct": 9.6,
+      "relief_m": 21,
+      "mean_elev_m": 27
+    },
+    {
+      "cell_id": "SN-1610",
+      "samples": 9,
+      "elevations": [24, 21, 21, 18, 25, 18, 20, 20, 17],
+      "mean_slope_pct": 1.7,
+      "max_slope_pct": 3.4,
+      "relief_m": 8,
+      "mean_elev_m": 20
+    },
+    {
+      "cell_id": "SN-1611",
+      "samples": 9,
+      "elevations": [12, 24, 25, 13, 21, 20, 40, 40, 20],
+      "mean_slope_pct": 4.2,
+      "max_slope_pct": 15.3,
+      "relief_m": 28,
+      "mean_elev_m": 24
+    },
+    {
+      "cell_id": "SN-1612",
+      "samples": 9,
+      "elevations": [55, 66, 20, 95, 99, 34, 71, 60, 36],
+      "mean_slope_pct": 13.2,
+      "max_slope_pct": 29.3,
+      "relief_m": 79,
+      "mean_elev_m": 60
+    },
+    {
+      "cell_id": "SN-1613",
+      "samples": 9,
+      "elevations": [44, 31, 28, 34, 30, 33, 50, 48, 51],
+      "mean_slope_pct": 4.3,
+      "max_slope_pct": 10.2,
+      "relief_m": 23,
+      "mean_elev_m": 39
+    },
+    {
+      "cell_id": "SN-1614",
+      "samples": 9,
+      "elevations": [45, 61, 80, 49, 54, 80, 75, 107, 68],
+      "mean_slope_pct": 10,
+      "max_slope_pct": 30,
+      "relief_m": 62,
+      "mean_elev_m": 69
+    },
+    {
+      "cell_id": "SN-1615",
+      "samples": 9,
+      "elevations": [91, 108, 54, 123, 107, 41, 117, 66, 50],
+      "mean_slope_pct": 13.1,
+      "max_slope_pct": 29.7,
+      "relief_m": 82,
+      "mean_elev_m": 84
+    },
+    {
+      "cell_id": "SN-1616",
+      "samples": 9,
+      "elevations": [125, 81, 52, 129, 68, 66, 115, 110, 52],
+      "mean_slope_pct": 12.2,
+      "max_slope_pct": 27.5,
+      "relief_m": 77,
+      "mean_elev_m": 89
+    },
+    {
+      "cell_id": "SN-1617",
+      "samples": 9,
+      "elevations": [128, 116, 55, 143, 100, 72, 103, 104, 136],
+      "mean_slope_pct": 14,
+      "max_slope_pct": 36.2,
+      "relief_m": 88,
+      "mean_elev_m": 106
+    },
+    {
+      "cell_id": "SN-1618",
+      "samples": 9,
+      "elevations": [105, 114, 150, 119, 119, 125, 127, 140, 126],
+      "mean_slope_pct": 6.4,
+      "max_slope_pct": 16.2,
+      "relief_m": 45,
+      "mean_elev_m": 125
+    },
+    {
+      "cell_id": "SN-1619",
+      "samples": 9,
+      "elevations": [134, 146, 141, 133, 110, 101, 81, 93, 136],
+      "mean_slope_pct": 12.4,
+      "max_slope_pct": 29.4,
+      "relief_m": 65,
+      "mean_elev_m": 119
+    },
+    {
+      "cell_id": "SN-1620",
+      "samples": 9,
+      "elevations": [81, 104, 140, 83, 97, 109, 98, 90, 105],
+      "mean_slope_pct": 7.2,
+      "max_slope_pct": 17.6,
+      "relief_m": 59,
+      "mean_elev_m": 101
+    },
+    {
+      "cell_id": "SN-1621",
+      "samples": 9,
+      "elevations": [111, 96, 93, 117, 123, 102, 135, 138, 124],
+      "mean_slope_pct": 6.9,
+      "max_slope_pct": 15.3,
+      "relief_m": 45,
+      "mean_elev_m": 115
+    },
+    {
+      "cell_id": "SN-1622",
+      "samples": 9,
+      "elevations": [148, 151, 136, 201, 163, 164, 246, 202, 219],
+      "mean_slope_pct": 15.4,
+      "max_slope_pct": 31.1,
+      "relief_m": 110,
+      "mean_elev_m": 181
+    },
+    {
+      "cell_id": "SN-1623",
+      "samples": 9,
+      "elevations": [253, 232, 247, 317, 304, 311, 394, 357, 388],
+      "mean_slope_pct": 23.9,
+      "max_slope_pct": 43.6,
+      "relief_m": 162,
+      "mean_elev_m": 311
+    },
+    {
+      "cell_id": "SN-1712",
+      "samples": 9,
+      "elevations": [21, 22, 18, 23, 21, 19, 25, 22, 22],
+      "mean_slope_pct": 0.9,
+      "max_slope_pct": 1.8,
+      "relief_m": 7,
+      "mean_elev_m": 21
+    },
+    {
+      "cell_id": "SN-1713",
+      "samples": 9,
+      "elevations": [24, 26, 20, 28, 24, 25, 46, 34, 31],
+      "mean_slope_pct": 3.2,
+      "max_slope_pct": 10.2,
+      "relief_m": 26,
+      "mean_elev_m": 29
+    },
+    {
+      "cell_id": "SN-1714",
+      "samples": 9,
+      "elevations": [55, 39, 32, 84, 69, 55, 60, 68, 37],
+      "mean_slope_pct": 9.3,
+      "max_slope_pct": 17,
+      "relief_m": 52,
+      "mean_elev_m": 55
+    },
+    {
+      "cell_id": "SN-1715",
+      "samples": 9,
+      "elevations": [49, 51, 33, 36, 36, 32, 50, 38, 38],
+      "mean_slope_pct": 3.8,
+      "max_slope_pct": 8.5,
+      "relief_m": 19,
+      "mean_elev_m": 40
+    },
+    {
+      "cell_id": "SN-1716",
+      "samples": 9,
+      "elevations": [40, 33, 43, 57, 37, 42, 46, 51, 47],
+      "mean_slope_pct": 4.4,
+      "max_slope_pct": 9.6,
+      "relief_m": 24,
+      "mean_elev_m": 44
+    },
+    {
+      "cell_id": "SN-1717",
+      "samples": 9,
+      "elevations": [52, 56, 54, 69, 78, 73, 120, 109, 83],
+      "mean_slope_pct": 9.2,
+      "max_slope_pct": 28.9,
+      "relief_m": 68,
+      "mean_elev_m": 77
+    },
+    {
+      "cell_id": "SN-1718",
+      "samples": 9,
+      "elevations": [137, 129, 94, 131, 157, 118, 130, 160, 120],
+      "mean_slope_pct": 9.7,
+      "max_slope_pct": 18,
+      "relief_m": 66,
+      "mean_elev_m": 131
+    },
+    {
+      "cell_id": "SN-1719",
+      "samples": 9,
+      "elevations": [139, 149, 120, 112, 135, 195, 144, 132, 206],
+      "mean_slope_pct": 15.5,
+      "max_slope_pct": 42.5,
+      "relief_m": 94,
+      "mean_elev_m": 148
+    },
+    {
+      "cell_id": "SN-1720",
+      "samples": 9,
+      "elevations": [158, 137, 201, 129, 149, 199, 128, 152, 176],
+      "mean_slope_pct": 10.9,
+      "max_slope_pct": 28.8,
+      "relief_m": 73,
+      "mean_elev_m": 159
+    },
+    {
+      "cell_id": "SN-1721",
+      "samples": 9,
+      "elevations": [106, 128, 190, 100, 108, 160, 113, 115, 127],
+      "mean_slope_pct": 11.1,
+      "max_slope_pct": 27.9,
+      "relief_m": 90,
+      "mean_elev_m": 127
+    },
+    {
+      "cell_id": "SN-1722",
+      "samples": 9,
+      "elevations": [126, 121, 129, 150, 144, 133, 217, 183, 171],
+      "mean_slope_pct": 12.1,
+      "max_slope_pct": 37.9,
+      "relief_m": 96,
+      "mean_elev_m": 153
+    },
+    {
+      "cell_id": "SN-1723",
+      "samples": 9,
+      "elevations": [250, 212, 189, 305, 283, 237, 381, 371, 301],
+      "mean_slope_pct": 26.8,
+      "max_slope_pct": 49.8,
+      "relief_m": 192,
+      "mean_elev_m": 281
+    },
+    {
+      "cell_id": "SN-1813",
+      "samples": 9,
+      "elevations": [21, 22, 21, 29, 24, 19, 40, 28, 26],
+      "mean_slope_pct": 2.6,
+      "max_slope_pct": 6.2,
+      "relief_m": 21,
+      "mean_elev_m": 26
+    },
+    {
+      "cell_id": "SN-1814",
+      "samples": 9,
+      "elevations": [40, 27, 22, 44, 28, 26, 31, 25, 24],
+      "mean_slope_pct": 2.9,
+      "max_slope_pct": 7.4,
+      "relief_m": 22,
+      "mean_elev_m": 30
+    },
+    {
+      "cell_id": "SN-1815",
+      "samples": 9,
+      "elevations": [31, 23, 27, 28, 28, 30, 56, 49, 25],
+      "mean_slope_pct": 4.8,
+      "max_slope_pct": 15.9,
+      "relief_m": 33,
+      "mean_elev_m": 33
+    },
+    {
+      "cell_id": "SN-1816",
+      "samples": 9,
+      "elevations": [61, 54, 29, 58, 50, 29, 58, 41, 30],
+      "mean_slope_pct": 4.1,
+      "max_slope_pct": 11.3,
+      "relief_m": 32,
+      "mean_elev_m": 46
+    },
+    {
+      "cell_id": "SN-1817",
+      "samples": 9,
+      "elevations": [70, 44, 33, 63, 72, 36, 75, 57, 42],
+      "mean_slope_pct": 7.7,
+      "max_slope_pct": 16.2,
+      "relief_m": 42,
+      "mean_elev_m": 55
+    },
+    {
+      "cell_id": "SN-1818",
+      "samples": 9,
+      "elevations": [73, 51, 48, 83, 69, 74, 94, 87, 82],
+      "mean_slope_pct": 6.4,
+      "max_slope_pct": 14.7,
+      "relief_m": 46,
+      "mean_elev_m": 73
+    },
+    {
+      "cell_id": "SN-1819",
+      "samples": 9,
+      "elevations": [112, 104, 78, 178, 152, 101, 239, 171, 146],
+      "mean_slope_pct": 20,
+      "max_slope_pct": 37.4,
+      "relief_m": 161,
+      "mean_elev_m": 142
+    },
+    {
+      "cell_id": "SN-1820",
+      "samples": 9,
+      "elevations": [231, 207, 173, 209, 275, 223, 181, 239, 279],
+      "mean_slope_pct": 22.6,
+      "max_slope_pct": 38.5,
+      "relief_m": 106,
+      "mean_elev_m": 224
+    },
+    {
+      "cell_id": "SN-1821",
+      "samples": 9,
+      "elevations": [201, 226, 273, 198, 275, 284, 159, 243, 326],
+      "mean_slope_pct": 20.5,
+      "max_slope_pct": 37.9,
+      "relief_m": 167,
+      "mean_elev_m": 243
+    },
+    {
+      "cell_id": "SN-1822",
+      "samples": 9,
+      "elevations": [155, 225, 333, 164, 233, 276, 164, 193, 274],
+      "mean_slope_pct": 20.5,
+      "max_slope_pct": 48.7,
+      "relief_m": 178,
+      "mean_elev_m": 224
+    },
+    {
+      "cell_id": "SN-1823",
+      "samples": 9,
+      "elevations": [195, 208, 239, 252, 238, 257, 308, 313, 337],
+      "mean_slope_pct": 18.9,
+      "max_slope_pct": 45.3,
+      "relief_m": 142,
+      "mean_elev_m": 261
+    },
+    {
+      "cell_id": "SN-1915",
+      "samples": 9,
+      "elevations": [29, 35, 26, 38, 37, 29, 36, 42, 32],
+      "mean_slope_pct": 2.6,
+      "max_slope_pct": 5.1,
+      "relief_m": 16,
+      "mean_elev_m": 34
+    },
+    {
+      "cell_id": "SN-0000",
+      "samples": 9,
+      "elevations": [235, 249, 280, 256, 265, 304, 218, 252, 308],
+      "mean_slope_pct": 12.3,
+      "max_slope_pct": 25.2,
+      "relief_m": 90,
+      "mean_elev_m": 263
+    },
+    {
+      "cell_id": "SN-0001",
+      "samples": 9,
+      "elevations": [181, 233, 299, 194, 213, 293, 170, 233, 278],
+      "mean_slope_pct": 16.8,
+      "max_slope_pct": 36.1,
+      "relief_m": 129,
+      "mean_elev_m": 233
+    },
+    {
+      "cell_id": "SN-0002",
+      "samples": 9,
+      "elevations": [178, 240, 258, 179, 230, 221, 222, 188, 160],
+      "mean_slope_pct": 16.7,
+      "max_slope_pct": 34.5,
+      "relief_m": 98,
+      "mean_elev_m": 208
+    },
+    {
+      "cell_id": "SN-0003",
+      "samples": 9,
+      "elevations": [205, 163, 135, 215, 187, 182, 243, 187, 173],
+      "mean_slope_pct": 12.1,
+      "max_slope_pct": 26.6,
+      "relief_m": 108,
+      "mean_elev_m": 188
+    },
+    {
+      "cell_id": "SN-0020",
+      "samples": 9,
+      "elevations": [196, 220, 215, 188, 211, 240, 208, 221, 249],
+      "mean_slope_pct": 8.4,
+      "max_slope_pct": 14.2,
+      "relief_m": 61,
+      "mean_elev_m": 216
+    },
+    {
+      "cell_id": "SN-0021",
+      "samples": 9,
+      "elevations": [221, 232, 254, 266, 215, 251, 302, 248, 237],
+      "mean_slope_pct": 13.9,
+      "max_slope_pct": 25.5,
+      "relief_m": 87,
+      "mean_elev_m": 247
+    },
+    {
+      "cell_id": "SN-0022",
+      "samples": 9,
+      "elevations": [322, 264, 233, 316, 288, 242, 285, 303, 262],
+      "mean_slope_pct": 13.3,
+      "max_slope_pct": 26.1,
+      "relief_m": 89,
+      "mean_elev_m": 279
+    },
+    {
+      "cell_id": "SN-0023",
+      "samples": 9,
+      "elevations": [282, 318, 272, 260, 329, 306, 274, 329, 296],
+      "mean_slope_pct": 14.1,
+      "max_slope_pct": 31.1,
+      "relief_m": 69,
+      "mean_elev_m": 296
+    },
+    {
+      "cell_id": "SN-0122",
+      "samples": 9,
+      "elevations": [259, 288, 226, 261, 308, 265, 256, 312, 318],
+      "mean_slope_pct": 14.9,
+      "max_slope_pct": 30,
+      "relief_m": 92,
+      "mean_elev_m": 277
+    },
+    {
+      "cell_id": "SN-0123",
+      "samples": 9,
+      "elevations": [265, 289, 318, 301, 299, 303, 290, 276, 268],
+      "mean_slope_pct": 9.2,
+      "max_slope_pct": 20.4,
+      "relief_m": 53,
+      "mean_elev_m": 290
+    },
+    {
+      "cell_id": "SN-0223",
+      "samples": 9,
+      "elevations": [306, 334, 290, 300, 344, 271, 268, 312, 266],
+      "mean_slope_pct": 15.4,
+      "max_slope_pct": 32.9,
+      "relief_m": 78,
+      "mean_elev_m": 299
+    },
+    {
+      "cell_id": "SN-0322",
+      "samples": 9,
+      "elevations": [294, 289, 324, 302, 266, 273, 257, 232, 218],
+      "mean_slope_pct": 14.8,
+      "max_slope_pct": 31.1,
+      "relief_m": 106,
+      "mean_elev_m": 273
+    },
+    {
+      "cell_id": "SN-0323",
+      "samples": 9,
+      "elevations": [250, 203, 199, 245, 188, 192, 235, 215, 147],
+      "mean_slope_pct": 12.7,
+      "max_slope_pct": 30.6,
+      "relief_m": 103,
+      "mean_elev_m": 208
+    },
+    {
+      "cell_id": "SN-0422",
+      "samples": 9,
+      "elevations": [338, 363, 316, 266, 306, 297, 219, 236, 232],
+      "mean_slope_pct": 20.9,
+      "max_slope_pct": 40.8,
+      "relief_m": 144,
+      "mean_elev_m": 286
+    },
+    {
+      "cell_id": "SN-0423",
+      "samples": 9,
+      "elevations": [197, 215, 212, 169, 187, 179, 149, 156, 188],
+      "mean_slope_pct": 10.3,
+      "max_slope_pct": 18.7,
+      "relief_m": 66,
+      "mean_elev_m": 184
+    },
+    {
+      "cell_id": "SN-0523",
+      "samples": 9,
+      "elevations": [242, 264, 293, 200, 252, 228, 226, 225, 185],
+      "mean_slope_pct": 16.5,
+      "max_slope_pct": 36.8,
+      "relief_m": 108,
+      "mean_elev_m": 235
+    },
+    {
+      "cell_id": "SN-0623",
+      "samples": 9,
+      "elevations": [334, 296, 224, 254, 261, 282, 212, 226, 229],
+      "mean_slope_pct": 20.1,
+      "max_slope_pct": 45.3,
+      "relief_m": 122,
+      "mean_elev_m": 258
+    },
+    {
+      "cell_id": "SN-1919",
+      "samples": 9,
+      "elevations": [81, 88, 69, 111, 102, 77, 154, 138, 102],
+      "mean_slope_pct": 11.6,
+      "max_slope_pct": 24.3,
+      "relief_m": 85,
+      "mean_elev_m": 102
+    },
+    {
+      "cell_id": "SN-1920",
+      "samples": 9,
+      "elevations": [163, 138, 119, 192, 143, 141, 230, 150, 160],
+      "mean_slope_pct": 12.6,
+      "max_slope_pct": 36.1,
+      "relief_m": 111,
+      "mean_elev_m": 160
+    },
+    {
+      "cell_id": "SN-1921",
+      "samples": 9,
+      "elevations": [235, 160, 184, 239, 178, 162, 294, 223, 219],
+      "mean_slope_pct": 18.9,
+      "max_slope_pct": 33.8,
+      "relief_m": 134,
+      "mean_elev_m": 210
+    },
+    {
+      "cell_id": "SN-1922",
+      "samples": 9,
+      "elevations": [320, 258, 234, 313, 285, 292, 305, 302, 333],
+      "mean_slope_pct": 13.3,
+      "max_slope_pct": 32.8,
+      "relief_m": 99,
+      "mean_elev_m": 294
+    },
+    {
+      "cell_id": "SN-1916",
+      "samples": 9,
+      "elevations": [30, 46, 37, 35, 44, 36, 37, 44, 41],
+      "mean_slope_pct": 2.7,
+      "max_slope_pct": 7.2,
+      "relief_m": 16,
+      "mean_elev_m": 39
+    },
+    {
+      "cell_id": "SN-1917",
+      "samples": 9,
+      "elevations": [39, 47, 44, 49, 52, 50, 44, 56, 54],
+      "mean_slope_pct": 2.7,
+      "max_slope_pct": 5.7,
+      "relief_m": 17,
+      "mean_elev_m": 48
+    },
+    {
+      "cell_id": "SN-1918",
+      "samples": 9,
+      "elevations": [48, 62, 58, 55, 71, 64, 71, 78, 65],
+      "mean_slope_pct": 4.5,
+      "max_slope_pct": 9.1,
+      "relief_m": 30,
+      "mean_elev_m": 64
+    },
+    {
+      "cell_id": "SN-1923",
+      "samples": 9,
+      "elevations": [271, 315, 333, 281, 308, 410, 313, 329, 412],
+      "mean_slope_pct": 17.9,
+      "max_slope_pct": 46,
+      "relief_m": 141,
+      "mean_elev_m": 330
+    }
+  ]
+}

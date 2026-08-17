@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotation>
+	<folder>PNGImages</folder>
+	<filename>비정형도로_000482_00002.png</filename>
+	<path>F:\DATASET\비정형도로\비정형도로_000482\PNGImages\비정형도로_000482_00002.png</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<height>1080</height>
+		<width>1920</width>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>car</name>
+		<pose>Unspecified</pose>
+		<difficult>0</difficult>
+		<truncated>0</truncated>
+		<bndbox>
+			<xmin>1282</xmin>
+			<ymin>296</ymin>
+			<xmax>1425</xmax>
+			<ymax>453</ymax>
+		</bndbox>
+	</object>
+</annotation>

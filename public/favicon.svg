@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="50%" stop-color="#0369A1"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0.3"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <filter id="dropShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <!-- Background Squircle -->
+  <rect x="16" y="16" width="480" height="480" rx="108" fill="url(#bgGrad)"/>
+  
+  <!-- Subtle border highlight -->
+  <rect x="18" y="18" width="476" height="476" rx="106" fill="none" stroke="#38BDF8" stroke-width="4" stroke-opacity="0.3"/>
+
+  <!-- Shield Base Shape -->
+  <path d="M 256 76 
+           C 340 76, 400 96, 400 136 
+           C 400 270, 340 376, 256 424 
+           C 172 376, 112 270, 112 136 
+           C 112 96, 172 76, 256 76 Z" 
+        fill="url(#shieldGrad)" 
+        stroke="#38BDF8" 
+        stroke-width="8" 
+        stroke-linejoin="round"
+        filter="url(#dropShadow)" />
+
+  <!-- Inner Safe Route / Road Path -->
+  <path d="M 256 120 
+           C 310 120, 356 138, 356 168 
+           C 356 258, 308 335, 256 370 
+           C 204 335, 156 258, 156 168 
+           C 156 138, 202 120, 256 120 Z" 
+        fill="#0F172A" 
+        fill-opacity="0.65" />
+
+  <!-- Pedestrian Symbol (Walking Person) -->
+  <!-- Head -->
+  <circle cx="256" cy="180" r="24" fill="#FFFFFF"/>
+  
+  <!-- Body & Dynamic Walking Pose -->
+  <path d="M 246 216 
+           L 266 216 
+           C 274 216, 280 222, 280 230 
+           L 278 280 
+           L 308 325 
+           C 313 332, 310 342, 302 346 
+           C 294 350, 285 347, 280 340 
+           L 256 304 
+           L 236 342 
+           C 231 350, 222 353, 214 348 
+           C 206 343, 203 334, 208 326 
+           L 238 274 
+           L 238 244 
+           L 218 258 
+           C 211 263, 201 261, 196 254 
+           C 191 247, 193 237, 200 232 
+           L 238 220 
+           C 241 217, 243 216, 246 216 Z" 
+        fill="#FFFFFF"/>
+
+  <!-- Forward Arm & Safety Glow -->
+  <path d="M 268 232 
+           L 298 250 
+           C 305 255, 307 265, 302 272 
+           C 297 279, 287 281, 280 276 
+           L 254 260 Z" 
+        fill="#FFFFFF"/>
+
+  <!-- Safety Check / Beacon Badge on Shield -->
+  <circle cx="360" cy="340" r="44" fill="url(#accentGrad)" filter="url(#dropShadow)" stroke="#FFFFFF" stroke-width="4"/>
+  <path d="M 344 340 L 355 352 L 378 328" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
