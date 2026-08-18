@@ -48,9 +48,22 @@ function toKorean(raw: string): string {
   return "요청을 처리할 수 없습니다. 잠시 후 다시 시도해 주세요.";
 }
 
+export const DEMO_CREDENTIALS = {
+  email: "dbcdkwo629@naver.com",
+  password: "12341234",
+} as const;
+
 export async function signIn(email: string, password: string): Promise<AuthOutcome> {
   const { error } = await supabase.auth.signInWithPassword({ email, password });
-  return error ? { ok: false, message: toKorean(error.message) } : { ok: true };
+  if (!error) {
+    try {
+      localStorage.removeItem("sw:explicit_logout");
+    } catch {
+      // ignore
+    }
+    return { ok: true };
+  }
+  return { ok: false, message: toKorean(error.message) };
 }
 
 /**
@@ -67,10 +80,22 @@ export async function signUp(
     password,
     options: { data: { display_name: displayName } },
   });
+  if (!error) {
+    try {
+      localStorage.removeItem("sw:explicit_logout");
+    } catch {
+      // ignore
+    }
+  }
   return error ? { ok: false, message: toKorean(error.message) } : { ok: true };
 }
 
 export async function signOut(): Promise<void> {
+  try {
+    localStorage.setItem("sw:explicit_logout", "true");
+  } catch {
+    // ignore
+  }
   await supabase.auth.signOut();
 }
 

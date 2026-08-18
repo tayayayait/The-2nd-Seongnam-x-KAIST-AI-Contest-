@@ -13,9 +13,16 @@ import { z } from "zod";
 
 import { AppShell } from "@/components/app-shell";
 import { Button, SegmentedControl, TextField, useFieldValidation } from "@/components/base";
-import { WarningIcon } from "@/components/icons";
+import { ShieldIcon, WarningIcon } from "@/components/icons";
 import { useSession } from "@/hooks/use-session";
-import { signIn, signUp, validateDisplayName, validateEmail, validatePassword } from "@/lib/auth";
+import {
+  DEMO_CREDENTIALS,
+  signIn,
+  signUp,
+  validateDisplayName,
+  validateEmail,
+  validatePassword,
+} from "@/lib/auth";
 
 const authSearch = z.object({
   /** 로그인 후 돌아갈 경로. 제보 화면에서 넘어올 때 쓴다 (§7-0). */
@@ -50,8 +57,8 @@ function AuthScreen() {
   const { user, loading: sessionLoading } = useSession();
 
   const [mode, setMode] = useState<Mode>("signin");
-  const [email, setEmail] = useState("");
-  const [password, setPassword] = useState("");
+  const [email, setEmail] = useState(DEMO_CREDENTIALS.email);
+  const [password, setPassword] = useState(DEMO_CREDENTIALS.password);
   const [displayName, setDisplayName] = useState("");
   const [submitting, setSubmitting] = useState(false);
   const [formError, setFormError] = useState<string | undefined>(undefined);
@@ -66,6 +73,19 @@ function AuthScreen() {
   useEffect(() => {
     if (!sessionLoading && user) void navigate({ to: destination });
   }, [sessionLoading, user, destination, navigate]);
+
+  async function handleQuickLogin() {
+    setFormError(undefined);
+    setSubmitting(true);
+    const result = await signIn(DEMO_CREDENTIALS.email, DEMO_CREDENTIALS.password);
+    setSubmitting(false);
+
+    if (!result.ok) {
+      setFormError(result.message);
+      return;
+    }
+    void navigate({ to: destination });
+  }
 
   async function onSubmit(event: React.FormEvent) {
     event.preventDefault();
@@ -106,6 +126,37 @@ function AuthScreen() {
         <p className="text-body-sm" style={{ color: "var(--muted-foreground)" }}>
           지도와 안전경로는 로그인 없이 이용할 수 있습니다. 제보를 보낼 때만 로그인이 필요합니다.
         </p>
+
+        {mode === "signin" ? (
+          <div
+            className="flex flex-col gap-3 rounded-[12px] p-4"
+            style={{
+              backgroundColor: "var(--card)",
+              border: "1px solid var(--border)",
+              boxShadow: "0 2px 8px rgba(0, 0, 0, 0.05)",
+            }}
+          >
+            <div className="flex items-center gap-2">
+              <span style={{ color: "var(--accent)" }}>
+                <ShieldIcon size={20} />
+              </span>
+              <p className="text-body-sm font-semibold" style={{ color: "var(--color-fg)" }}>
+                심사위원 원클릭 로그인
+              </p>
+            </div>
+            <p className="text-caption" style={{ color: "var(--muted-foreground)" }}>
+              심사위원이 모든 기능(제보·내 제보·관리자 등)을 즉시 확인하실 수 있도록 전용 계정 정보가 미리 입력되어 있습니다.
+            </p>
+            <Button
+              type="button"
+              size="md"
+              loading={submitting}
+              onClick={() => void handleQuickLogin()}
+            >
+              심사위원 계정으로 즉시 로그인
+            </Button>
+          </div>
+        ) : null}
 
         <SegmentedControl
           options={MODES}

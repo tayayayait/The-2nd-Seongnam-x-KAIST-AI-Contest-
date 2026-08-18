@@ -1,6 +1,7 @@
 import React, { createContext, useContext, useEffect, useState, type ReactNode } from "react";
 import type { Session, User } from "@supabase/supabase-js";
 import { supabase } from "@/integrations/supabase/client";
+import { DEMO_CREDENTIALS } from "@/lib/auth";
 
 export interface SessionContextType {
   session: Session | null;
@@ -28,11 +29,42 @@ export function SessionProvider({ children }: { children: ReactNode }) {
       setSession(next);
       setLoading(false);
     });
-    void supabase.auth.getSession().then(({ data }) => {
+
+    void supabase.auth.getSession().then(async ({ data }) => {
       if (!active) return;
-      setSession(data.session);
-      setLoading(false);
+      if (data.session) {
+        setSession(data.session);
+        setLoading(false);
+      } else {
+        // 심사위원 원활한 평가를 위해 자동 로그인 지원
+        let explicitLogout = false;
+        try {
+          explicitLogout = localStorage.getItem("sw:explicit_logout") === "true";
+        } catch {
+          // ignore
+        }
+
+        if (!explicitLogout) {
+          try {
+            const { data: signInData, error } = await supabase.auth.signInWithPassword({
+              email: DEMO_CREDENTIALS.email,
+              password: DEMO_CREDENTIALS.password,
+            });
+            if (!active) return;
+            if (!error && signInData.session) {
+              setSession(signInData.session);
+              setLoading(false);
+              return;
+            }
+          } catch {
+            // 실패 시 일반 미로그인 상태로 유지
+          }
+        }
+        setSession(null);
+        setLoading(false);
+      }
     });
+
     return () => {
       active = false;
       sub.subscription.unsubscribe();
